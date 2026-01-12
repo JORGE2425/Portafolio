@@ -1,0 +1,1093 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Portafolio profesional de Jorge Sotomayor - Tecnología, Producto, Datos y Gestión de Proyectos">
+    <meta name="keywords"
+        content="Jorge Sotomayor, Ingeniería Industrial, Tecnología, Datos, Power BI, Python, Gestión de Proyectos">
+    <meta name="author" content="Jorge Sotomayor">
+    <title>Jorge Sotomayor | Portafolio Profesional</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <!-- Cursor personalizado -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Particles Background -->
+    <div id="particles-js"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">
+                <span class="logo-text">JS</span>
+            </a>
+            <div class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link active">Inicio</a>
+                <a href="#about" class="nav-link">Sobre Mí</a>
+                <a href="#experience" class="nav-link">Experiencia</a>
+                <a href="#projects" class="nav-link">Proyectos</a>
+                <a href="#skills" class="nav-link">Habilidades</a>
+                <a href="#certifications" class="nav-link">Certificaciones</a>
+                <a href="#contact" class="nav-link">Contacto</a>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-image-container" data-aos="zoom-in" data-aos-duration="1000">
+                <div class="hero-image-wrapper">
+                    <img src="assets/img/profile.jpg" alt="Jorge Sotomayor" class="hero-image">
+                    <div class="hero-image-border"></div>
+                    <div class="hero-image-glow"></div>
+                </div>
+                <div class="status-badge">
+                    <span class="status-dot"></span>
+                    Disponible para oportunidades
+                </div>
+            </div>
+
+            <div class="hero-text" data-aos="fade-up" data-aos-delay="200">
+                <p class="hero-greeting">¡Hola! Soy</p>
+                <h1 class="hero-title">
+                    <span class="name-first">Jorge</span>
+                    <span class="name-last">Sotomayor</span>
+                </h1>
+                <div class="hero-subtitle-container">
+                    <span class="hero-subtitle-prefix">›</span>
+                    <h2 class="hero-subtitle" id="typewriter"></h2>
+                    <span class="typewriter-cursor">|</span>
+                </div>
+                <p class="hero-description">
+                    Estudiante de Ingeniería Industrial con pasión por la
+                    <span class="highlight">transformación digital</span> y la
+                    <span class="highlight">toma de decisiones basada en datos</span>.
+                </p>
+
+                <div class="hero-stats">
+                    <div class="stat-item" data-aos="fade-up" data-aos-delay="400">
+                        <span class="stat-number" data-count="20">0</span>
+                        <span class="stat-label">Top % Universidad</span>
+                    </div>
+                    <div class="stat-item" data-aos="fade-up" data-aos-delay="500">
+                        <span class="stat-number" data-count="4">0</span>
+                        <span class="stat-label">Experiencias</span>
+                    </div>
+                    <div class="stat-item" data-aos="fade-up" data-aos-delay="600">
+                        <span class="stat-number" data-count="10">0</span>
+                        <span class="stat-label">Certificaciones</span>
+                    </div>
+                </div>
+
+                <div class="hero-cta" data-aos="fade-up" data-aos-delay="700">
+                    <a href="#contact" class="btn btn-primary">
+                        <span>Contáctame</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#projects" class="btn btn-secondary">
+                        <span>Ver Proyectos</span>
+                        <i class="fas fa-briefcase"></i>
+                    </a>
+                </div>
+
+                <div class="hero-socials" data-aos="fade-up" data-aos-delay="800">
+                    <a href="https://www.linkedin.com/in/jorge-joel-sotomayor-villasante/" target="_blank"
+                        class="social-link" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="mailto:jjsotomayorv08@gmail.com" class="social-link" aria-label="Email">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                    <a href="https://wa.me/51996620014" target="_blank" class="social-link" aria-label="WhatsApp">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                    <a href="https://github.com" target="_blank" class="social-link" aria-label="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle">Conóceme</span>
+                <h2 class="section-title">Sobre Mí</h2>
+            </div>
+
+            <div class="about-content">
+                <div class="about-text" data-aos="fade-right">
+                    <p class="about-intro">
+                        Soy un estudiante de <strong>Ingeniería Industrial</strong> en la Universidad Nacional de San
+                        Agustín,
+                        actualmente en el <strong>9.º semestre</strong> y parte del <strong>quinto superior (Top
+                            20%)</strong>.
+                    </p>
+                    <p>
+                        Mi experiencia abarca el desarrollo de soluciones web, optimización de procesos y liderazgo de
+                        equipos
+                        multidisciplinarios. Tengo una base sólida en <strong>Python, Power BI, WordPress</strong> y
+                        análisis
+                        financiero, con un fuerte interés en la transformación digital.
+                    </p>
+                    <div class="about-info">
+                        <div class="info-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Arequipa, Perú</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-graduation-cap"></i>
+                            <span>Egreso: 2026</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-language"></i>
+                            <span>Español (Nativo) | Inglés (Intermedio)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-cards" data-aos="fade-left">
+                    <div class="about-card">
+                        <div class="card-icon">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                        <h3>Tecnología & Producto</h3>
+                        <p>Desarrollo web, optimización de plataformas digitales y soluciones tecnológicas innovadoras.
+                        </p>
+                    </div>
+                    <div class="about-card">
+                        <div class="card-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h3>Datos & Análisis</h3>
+                        <p>Visualización de datos, dashboards interactivos y análisis para la toma de decisiones.</p>
+                    </div>
+                    <div class="about-card">
+                        <div class="card-icon">
+                            <i class="fas fa-tasks"></i>
+                        </div>
+                        <h3>Gestión de Proyectos</h3>
+                        <p>Liderazgo de equipos, metodologías PMI y coordinación de proyectos complejos.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle">Mi Trayectoria</span>
+                <h2 class="section-title">Experiencia Profesional</h2>
+            </div>
+
+            <div class="timeline">
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="100">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <span class="timeline-date">
+                                <i class="fas fa-calendar-alt"></i>
+                                Abril 2025 – Presente
+                            </span>
+                            <span class="timeline-badge current">Actual</span>
+                        </div>
+                        <h3 class="timeline-title">Subdirector de Finanzas y Logística</h3>
+                        <h4 class="timeline-company">
+                            <i class="fas fa-building"></i>
+                            CEDIPRO INGENIA UNSA
+                        </h4>
+                        <ul class="timeline-list">
+                            <li>Colaboré en la planificación estratégica financiera y operativa</li>
+                            <li>Implementé mejoras en procesos administrativos y logísticos</li>
+                            <li>Coordiné áreas financieras y logísticas para objetivos institucionales</li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span class="tag">Finanzas</span>
+                            <span class="tag">Logística</span>
+                            <span class="tag">Planificación</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <span class="timeline-date">
+                                <i class="fas fa-calendar-alt"></i>
+                                Octubre 2024 – Presente
+                            </span>
+                            <span class="timeline-badge current">Actual</span>
+                        </div>
+                        <h3 class="timeline-title">Miembro del Área de Tecnología & Producto</h3>
+                        <h4 class="timeline-company">
+                            <i class="fas fa-globe"></i>
+                            Impact Startup Competition (ISC LATAM)
+                        </h4>
+                        <ul class="timeline-list">
+                            <li>Desarrollé y optimicé la página web principal con WordPress</li>
+                            <li>Implementé mejoras digitales optimizando usabilidad y flujos de trabajo</li>
+                            <li>Coordiné con equipos de Tecnología, Diseño y Operaciones</li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span class="tag">WordPress</span>
+                            <span class="tag">UX/UI</span>
+                            <span class="tag">Desarrollo Web</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="300">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <span class="timeline-date">
+                                <i class="fas fa-calendar-alt"></i>
+                                2024
+                            </span>
+                        </div>
+                        <h3 class="timeline-title">Director del Proyecto – "Rumbo al CAPM"</h3>
+                        <h4 class="timeline-company">
+                            <i class="fas fa-building"></i>
+                            CEDIPRO INGENIA UNSA
+                        </h4>
+                        <ul class="timeline-list">
+                            <li>Diseñé programa de capacitación basado en PMBOK® 7.ª edición</li>
+                            <li>Capacité a <strong>150 estudiantes</strong> para certificación CAPM</li>
+                            <li>Supervisé planificación de recursos y cronograma del proyecto</li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span class="tag">PMI</span>
+                            <span class="tag">PMBOK</span>
+                            <span class="tag">Liderazgo</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="400">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <span class="timeline-date">
+                                <i class="fas fa-calendar-alt"></i>
+                                2024
+                            </span>
+                        </div>
+                        <h3 class="timeline-title">Analista Financiero</h3>
+                        <h4 class="timeline-company">
+                            <i class="fas fa-building"></i>
+                            CEDIPRO INGENIA UNSA
+                        </h4>
+                        <ul class="timeline-list">
+                            <li>Realicé diagnósticos financieros y optimicé recursos en <strong>20%</strong></li>
+                            <li>Elaboré informes financieros para gestión presupuestaria</li>
+                            <li>Dirigí logística operativa de actividades institucionales</li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span class="tag">Análisis Financiero</span>
+                            <span class="tag">KPIs</span>
+                            <span class="tag">Presupuestos</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle">Mi Trabajo</span>
+                <h2 class="section-title">Proyectos Destacados</h2>
+            </div>
+
+            <!-- Dual Carousels Container -->
+            <div class="dual-carousels-wrapper">
+
+                <!-- Academic Projects Carousel -->
+                <div class="carousel-column" data-aos="fade-right" data-aos-delay="200">
+                    <div class="carousel-header">
+                        <div class="carousel-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <h3>Proyectos Académicos</h3>
+                        <span class="carousel-count">5 proyectos</span>
+                    </div>
+
+                    <div class="carousel-3d" id="academic-carousel">
+                        <div class="carousel-3d-container">
+                            <!-- Academic Project 1: Rumbo al CAPM -->
+                            <div class="carousel-3d-slide active">
+                                <div class="project-card-3d">
+                                    <div class="project-card-image">
+                                        <img src="assets/projects/rumbo-capm.jpg" alt="Rumbo al CAPM - Ponencia PMI">
+                                    </div>
+                                    <div class="project-card-inner">
+                                        <div class="role-badge director">
+                                            <i class="fas fa-crown"></i> Director de Proyecto
+                                        </div>
+                                        <h4>Rumbo al CAPM</h4>
+                                        <p class="project-org">CEDIPRO INGENIA UNSA</p>
+                                        <p class="project-desc">
+                                            Programa integral de capacitación basado en la Guía PMBOK® 7.ª edición para
+                                            preparar a profesionales hacia la certificación CAPM del PMI. Gestión
+                                            completa de 150 participantes, coordinación de instructores, desarrollo de
+                                            materiales didácticos y seguimiento del progreso de los asistentes.
+                                        </p>
+                                        <div class="project-tags">
+                                            <span>PMI</span>
+                                            <span>PMBOK 7</span>
+                                            <span>CAPM</span>
+                                            <span>Liderazgo</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Academic Project 2: CONEMAGP 2025 -->
+                            <div class="carousel-3d-slide">
+                                <div class="project-card-3d">
+                                    <div class="project-card-image">
+                                        <img src="assets/projects/conemagp.jpg"
+                                            alt="CONEMAGP 2025 - Congreso Gestión de Proyectos">
+                                    </div>
+                                    <div class="project-card-inner">
+                                        <div class="role-badge subdirector">
+                                            <i class="fas fa-star"></i> Subdirector de Ventas
+                                        </div>
+                                        <h4>CONEMAGP 2025</h4>
+                                        <p class="project-org">Congreso Macroregional de Gestión de Proyectos</p>
+                                        <p class="project-desc">
+                                            Planificación y ejecución de estrategias comerciales para el Congreso
+                                            Macroregional. Diseño de paquetes de patrocinio, gestión de entradas
+                                            corporativas, coordinación con equipos de marketing y logística, análisis de
+                                            métricas de conversión, y cumplimiento de objetivos de recaudación.
+                                        </p>
+                                        <div class="project-tags">
+                                            <span>Ventas B2B</span>
+                                            <span>Estrategia</span>
+                                            <span>Gestión</span>
+                                            <span>Networking</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Academic Project 3: CI XPLORA 2da Edición -->
+                            <div class="carousel-3d-slide">
+                                <div class="project-card-3d">
+                                    <div class="project-card-image">
+                                        <img src="assets/projects/ci-xplora.png" alt="CI XPLORA - Evento Virtual">
+                                    </div>
+                                    <div class="project-card-inner">
+                                        <div class="role-badge director">
+                                            <i class="fas fa-crown"></i> Director de Proyecto
+                                        </div>
+                                        <h4>CI XPLORA 2da Edición</h4>
+                                        <p class="project-org">CEDIPRO INGENIA UNSA</p>
+                                        <p class="project-desc">
+                                            Evento virtual de 2 días con alcance internacional. Día 1: Ciclo de
+                                            conferencias sobre Talento Humano con ponentes de México, Colombia y Perú.
+                                            Día 2: Panel de Proyectos Tecnológicos enfocado en innovación y
+                                            transformación digital. Gestión de streaming, coordinación de speakers y
+                                            moderación.
+                                        </p>
+                                        <div class="project-tags">
+                                            <span>Evento Virtual</span>
+                                            <span>Talento Humano</span>
+                                            <span>Tech</span>
+                                            <span>Internacional</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Academic Project 4: Talent & Skills Volunteer Week -->
+                            <div class="carousel-3d-slide">
+                                <div class="project-card-3d">
+                                    <div class="project-card-image">
+                                        <img src="assets/projects/talent-skills.png"
+                                            alt="Talent & Skills Volunteer Week - IEEE WIE">
+                                    </div>
+                                    <div class="project-card-inner">
+                                        <div class="role-badge speaker">
+                                            <i class="fas fa-microphone"></i> Tallerista
+                                        </div>
+                                        <h4>Talent & Skills Volunteer Week</h4>
+                                        <p class="project-org">IEEE Women in Engineering UNSA</p>
+                                        <p class="project-desc">
+                                            Facilitador del taller "Gestión Efectiva de Presupuestos y Operaciones en
+                                            Eventos". Metodología práctica aplicando técnicas de planificación
+                                            financiera, control de costos, gestión de proveedores y optimización
+                                            logística para la organización exitosa de eventos académicos y
+                                            profesionales.
+                                        </p>
+                                        <div class="project-tags">
+                                            <span>IEEE</span>
+                                            <span>Finanzas</span>
+                                            <span>Capacitación</span>
+                                            <span>Eventos</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Academic Project 5: AI Career Boost -->
+                            <div class="carousel-3d-slide">
+                                <div class="project-card-3d">
+                                    <div class="project-card-image">
+                                        <img src="assets/projects/ai-career-boost.png"
+                                            alt="AI Career Boost - NXTEP Innova Ulima">
+                                    </div>
+                                    <div class="project-card-inner">
+                                        <div class="role-badge team">
+                                            <i class="fas fa-users"></i> Equipo Organizador
+                                        </div>
+                                        <h4>AI Career Boost</h4>
+                                        <p class="project-org">NXTEP - Área de Events</p>
+                                        <p class="project-desc">
+                                            Evento enfocado en potenciar la empleabilidad universitaria mediante
+                                            Inteligencia Artificial. Colaboración estratégica con Innova Ulima.
+                                            Organización de conferencias magistrales, paneles de discusión con expertos
+                                            de la industria tech, y talleres prácticos sobre herramientas de IA para la
+                                            búsqueda de empleo.
+                                        </p>
+                                        <div class="project-tags">
+                                            <span>IA</span>
+                                            <span>Empleabilidad</span>
+                                            <span>Tech</span>
+                                            <span>NXTEP</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 3D Carousel Controls -->
+                        <button class="carousel-3d-btn prev" aria-label="Anterior">
+                            <i class="fas fa-chevron-left"></i>
+                        </button>
+                        <button class="carousel-3d-btn next" aria-label="Siguiente">
+                            <i class="fas fa-chevron-right"></i>
+                        </button>
+                        <div class="carousel-3d-dots"></div>
+                    </div>
+                </div>
+
+                <!-- Technological Projects Carousel -->
+                <div class="carousel-column" data-aos="fade-left" data-aos-delay="400">
+                    <div class="carousel-header tech">
+                        <div class="carousel-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h3>Proyectos Tecnológicos</h3>
+                        <span class="carousel-count">6 proyectos</span>
+                    </div>
+
+                    <div class="carousel-3d" id="tech-carousel">
+                        <div class="carousel-3d-container">
+                            <!-- Tech Project 1: FinanzApp Pro -->
+                            <div class="carousel-3d-slide active">
+                                <div class="project-card-3d tech">
+                                    <div class="project-card-image">
+                                        <img src="assets/projects/finanzapp-1.png" alt="FinanzApp Pro - Dashboard"
+                                            data-gallery="[&quot;assets/projects/finanzapp-1.png&quot;, &quot;assets/projects/finanzapp-2.png&quot;]">
+                                    </div>
+                                    <div class="project-card-inner">
+                                        <div class="tech-badge">
+                                            <i class="fas fa-laptop-code"></i> Full-Stack
+                                        </div>
+                                        <h4>FinanzApp Pro</h4>
+                                        <p class="project-category-label">FinTech • Finanzas Personales</p>
+                                        <p class="project-desc">
+                                            Aplicación web responsive para gestión de finanzas personales. Dashboard con
+                                            KPIs en tiempo real (Ingresos, Egresos, Balance, Deudas). CRUD completo de
+                                            transacciones, gestión de deudas bidireccional ("Me Deben"/"Yo Debo"),
+                                            gráficos interactivos con Chart.js, y diseño responsive con tema oscuro.
+                                        </p>
+                                        <div class="project-tech-stack">
+                                            <span><i class="fab fa-google"></i> Apps Script</span>
+                                            <span><i class="fab fa-js"></i> JavaScript</span>
+                                            <span><i class="fas fa-chart-pie"></i> Chart.js</span>
+                                            <span><i class="fab fa-html5"></i> HTML/CSS</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Tech Project 2: WhatsApp Automation -->
+                            <div class="carousel-3d-slide">
+                                <div class="project-card-3d tech">
+                                    <div class="project-card-image">
+                                        <img src="assets/projects/whatsapp-1.png" alt="WhatsApp Automation System"
+                                            data-gallery="[&quot;assets/projects/whatsapp-1.png&quot;, &quot;assets/projects/whatsapp-2.png&quot;]">
+                                    </div>
+                                    <div class="project-card-inner">
+                                        <div class="tech-badge">
+                                            <i class="fas fa-laptop-code"></i> Full-Stack
+                                        </div>
+                                        <h4>WhatsApp Automation System</h4>
+                                        <p class="project-category-label">Automation • Mensajería Masiva</p>
+                                        <p class="project-desc">
+                                            Sistema empresarial de envío masivo de mensajes vía WhatsApp Web. Incluye
+                                            gestión de contactos con Excel/CSV, plantillas personalizables con variables
+                                            dinámicas, programación de mensajes con Node-Cron, dashboard con
+                                            estadísticas en tiempo real y comunicación bidireccional con Socket.IO.
+                                        </p>
+                                        <div class="project-tech-stack">
+                                            <span><i class="fab fa-node-js"></i> Node.js</span>
+                                            <span><i class="fas fa-plug"></i> Socket.IO</span>
+                                            <span><i class="fab fa-whatsapp"></i> WA Web.js</span>
+                                            <span><i class="fas fa-server"></i> Express</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Tech Project 3: Prezi to PDF -->
+                            <div class="carousel-3d-slide">
+                                <div class="project-card-3d tech">
+                                    <div class="project-card-image">
+                                        <img src="assets/projects/prezi-pdf.png" alt="Prezi to PDF Converter">
+                                    </div>
+                                    <div class="project-card-inner">
+                                        <div class="tech-badge">
+                                            <i class="fas fa-robot"></i> Automation
+                                        </div>
+                                        <h4>Prezi to PDF Converter</h4>
+                                        <p class="project-category-label">Web Scraping • Automatización</p>
+                                        <p class="project-desc">
+                                            Script de automatización con Selenium WebDriver que captura presentaciones
+                                            Prezi frame por frame. Detección inteligente de fin de presentación mediante
+                                            comparación de hashes de imagen, procesamiento con Pillow para optimización,
+                                            y generación de PDFs de alta calidad con FPDF.
+                                        </p>
+                                        <div class="project-tech-stack">
+                                            <span><i class="fab fa-python"></i> Python</span>
+                                            <span><i class="fas fa-robot"></i> Selenium</span>
+                                            <span><i class="fas fa-image"></i> Pillow</span>
+                                            <span><i class="fas fa-file-pdf"></i> FPDF</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Tech Project 4: Dashboard Ingenia -->
+                            <div class="carousel-3d-slide">
+                                <div class="project-card-3d tech">
+                                    <div class="project-card-image">
+                                        <img src="assets/projects/dashboard-ingenia-1.png"
+                                            alt="Dashboard Flujo de Dinero INGENIA"
+                                            data-gallery="[&quot;assets/projects/dashboard-ingenia-1.png&quot;, &quot;assets/projects/dashboard-ingenia-2.png&quot;]">
+                                    </div>
+                                    <div class="project-card-inner">
+                                        <div class="tech-badge">
+                                            <i class="fas fa-chart-bar"></i> Data Analytics
+                                        </div>
+                                        <h4>Dashboard Flujo de Dinero INGENIA</h4>
+                                        <p class="project-category-label">Business Intelligence • Visualización</p>
+                                        <p class="project-desc">
+                                            Dashboard profesional para CEDIPRO INGENIA UNSA con 8 KPIs ejecutivos, 7
+                                            gráficos interactivos (barras, líneas, dona, área), filtros dinámicos por
+                                            fechas/categorías, sistema de alertas automáticas por umbrales, y
+                                            exportación completa a PDF con html2pdf.js.
+                                        </p>
+                                        <div class="project-tech-stack">
+                                            <span><i class="fab fa-js"></i> JavaScript</span>
+                                            <span><i class="fas fa-chart-pie"></i> Chart.js</span>
+                                            <span><i class="fab fa-google"></i> Sheets API</span>
+                                            <span><i class="fas fa-file-pdf"></i> html2pdf</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Tech Project 5: HMI SCADA -->
+                            <div class="carousel-3d-slide">
+                                <div class="project-card-3d tech">
+                                    <div class="project-card-image">
+                                        <img src="assets/projects/hmi-scada-1.png"
+                                            alt="HMI SCADA - Purificación Sanguínea"
+                                            data-gallery="[&quot;assets/projects/hmi-scada-1.png&quot;, &quot;assets/projects/hmi-scada-2.png&quot;]">
+                                    </div>
+                                    <div class="project-card-inner">
+                                        <div class="tech-badge">
+                                            <i class="fas fa-industry"></i> Industrial
+                                        </div>
+                                        <h4>HMI SCADA - Purificación Sanguínea</h4>
+                                        <p class="project-category-label">Control Industrial • Monitoreo</p>
+                                        <p class="project-desc">
+                                            Interfaz Humano-Máquina (HMI) para monitoreo en tiempo real de sistema de
+                                            purificación sanguínea. Incluye gauges analógicos animados, gráficos de
+                                            tendencias con Matplotlib, panel de alarmas con clasificación por severidad,
+                                            registro histórico de datos en CSV, y reportes automáticos.
+                                        </p>
+                                        <div class="project-tech-stack">
+                                            <span><i class="fab fa-python"></i> Python</span>
+                                            <span><i class="fas fa-window-maximize"></i> Tkinter</span>
+                                            <span><i class="fas fa-chart-area"></i> Matplotlib</span>
+                                            <span><i class="fas fa-database"></i> CSV</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Tech Project 6: Cerebro CV -->
+                            <div class="carousel-3d-slide">
+                                <div class="project-card-3d tech">
+                                    <div class="project-card-image">
+                                        <img src="assets/projects/cerebro-cv.png"
+                                            alt="Cerebro CV - Gestión Inteligente">
+                                    </div>
+                                    <div class="project-card-inner">
+                                        <div class="tech-badge">
+                                            <i class="fas fa-robot"></i> AI/ML
+                                        </div>
+                                        <h4>Cerebro CV - Gestión Inteligente</h4>
+                                        <p class="project-category-label">Inteligencia Artificial • HR Tech</p>
+                                        <p class="project-desc">
+                                            Plataforma integral de gestión de CVs potenciada por IA. Extracción
+                                            automática de datos con OCR (Tesseract), procesamiento de lenguaje natural
+                                            con spaCy, matching inteligente con vacantes usando embeddings, generación
+                                            de currículums optimizados para ATS con LaTeX, y análisis de compatibilidad
+                                            con OpenAI GPT-4.
+                                        </p>
+                                        <div class="project-tech-stack">
+                                            <span><i class="fab fa-python"></i> FastAPI</span>
+                                            <span><i class="fab fa-react"></i> React</span>
+                                            <span><i class="fas fa-brain"></i> OpenAI</span>
+                                            <span><i class="fab fa-docker"></i> Docker</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 3D Carousel Controls -->
+                        <button class="carousel-3d-btn prev" aria-label="Anterior">
+                            <i class="fas fa-chevron-left"></i>
+                        </button>
+                        <button class="carousel-3d-btn next" aria-label="Siguiente">
+                            <i class="fas fa-chevron-right"></i>
+                        </button>
+                        <div class="carousel-3d-dots"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle">Mis Competencias</span>
+                <h2 class="section-title">Habilidades</h2>
+            </div>
+
+            <div class="skills-content">
+                <div class="skills-category" data-aos="fade-up" data-aos-delay="100">
+                    <h3 class="category-title">
+                        <i class="fas fa-code"></i>
+                        Programación & Datos
+                    </h3>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fab fa-python"></i>
+                            </div>
+                            <span class="skill-name">Python</span>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fas fa-chart-pie"></i>
+                            </div>
+                            <span class="skill-name">Power BI</span>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fas fa-database"></i>
+                            </div>
+                            <span class="skill-name">SQL</span>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fas fa-file-excel"></i>
+                            </div>
+                            <span class="skill-name">Excel Avanzado</span>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fab fa-github"></i>
+                            </div>
+                            <span class="skill-name">GitHub</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skills-category" data-aos="fade-up" data-aos-delay="200">
+                    <h3 class="category-title">
+                        <i class="fas fa-globe"></i>
+                        Desarrollo Web
+                    </h3>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fab fa-wordpress"></i>
+                            </div>
+                            <span class="skill-name">WordPress</span>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fab fa-html5"></i>
+                            </div>
+                            <span class="skill-name">HTML5</span>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fab fa-css3-alt"></i>
+                            </div>
+                            <span class="skill-name">CSS3</span>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fab fa-js-square"></i>
+                            </div>
+                            <span class="skill-name">JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skills-category" data-aos="fade-up" data-aos-delay="300">
+                    <h3 class="category-title">
+                        <i class="fas fa-briefcase"></i>
+                        Gestión & Finanzas
+                    </h3>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fas fa-tasks"></i>
+                            </div>
+                            <span class="skill-name">PMI / PMBOK</span>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fas fa-industry"></i>
+                            </div>
+                            <span class="skill-name">SAP S/4HANA</span>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <span class="skill-name">Análisis KPIs</span>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fas fa-coins"></i>
+                            </div>
+                            <span class="skill-name">Presupuestos</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skills-category" data-aos="fade-up" data-aos-delay="400">
+                    <h3 class="category-title">
+                        <i class="fas fa-users"></i>
+                        Habilidades Blandas
+                    </h3>
+                    <div class="skills-grid soft-skills">
+                        <div class="skill-item soft">
+                            <i class="fas fa-crown"></i>
+                            <span class="skill-name">Liderazgo</span>
+                        </div>
+                        <div class="skill-item soft">
+                            <i class="fas fa-comments"></i>
+                            <span class="skill-name">Comunicación</span>
+                        </div>
+                        <div class="skill-item soft">
+                            <i class="fas fa-puzzle-piece"></i>
+                            <span class="skill-name">Resolución de Problemas</span>
+                        </div>
+                        <div class="skill-item soft">
+                            <i class="fas fa-handshake"></i>
+                            <span class="skill-name">Trabajo en Equipo</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="certifications section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle">Formación Continua</span>
+                <h2 class="section-title">Certificaciones</h2>
+            </div>
+
+            <div class="certifications-grid">
+                <div class="cert-card" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="cert-icon">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h3>El Líder Data-Driven</h3>
+                    <p>KLUSTOMER</p>
+                </div>
+
+                <div class="cert-card" data-aos="zoom-in" data-aos-delay="150">
+                    <div class="cert-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3>SQL Básico</h3>
+                    <p>WE Educación Ejecutiva • Microsoft Partner</p>
+                </div>
+
+                <div class="cert-card" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="cert-icon">
+                        <i class="fas fa-file-excel"></i>
+                    </div>
+                    <h3>Excel con Macros</h3>
+                    <p>WE Educación Ejecutiva • Microsoft Partner</p>
+                </div>
+
+                <div class="cert-card" data-aos="zoom-in" data-aos-delay="250">
+                    <div class="cert-icon">
+                        <i class="fab fa-python"></i>
+                    </div>
+                    <h3>Python Fundamentals</h3>
+                    <p>WE Educación Ejecutiva • Microsoft Partner</p>
+                </div>
+
+                <div class="cert-card" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="cert-icon">
+                        <i class="fas fa-project-diagram"></i>
+                    </div>
+                    <h3>Fundamentos PMI</h3>
+                    <p>Universidad Nacional de Ingeniería (UNI)</p>
+                </div>
+
+                <div class="cert-card" data-aos="zoom-in" data-aos-delay="350">
+                    <div class="cert-icon">
+                        <i class="fas fa-calculator"></i>
+                    </div>
+                    <h3>Contabilidad Financiera con ERP</h3>
+                    <p>WE Educación Ejecutiva • Microsoft Partner</p>
+                </div>
+
+                <div class="cert-card" data-aos="zoom-in" data-aos-delay="375">
+                    <div class="cert-icon">
+                        <i class="fas fa-industry"></i>
+                    </div>
+                    <h3>SAP S/4 HANA FI</h3>
+                    <p>WE Educación Ejecutiva • SAP Partner</p>
+                </div>
+
+                <div class="cert-card" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="cert-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3>Microsoft Excel</h3>
+                    <p>Datux • Básico, Intermedio y Avanzado</p>
+                </div>
+
+                <div class="cert-card" data-aos="zoom-in" data-aos-delay="450">
+                    <div class="cert-icon">
+                        <i class="fas fa-chart-bar"></i>
+                    </div>
+                    <h3>Power BI</h3>
+                    <p>WE Educación Ejecutiva • Microsoft Partner</p>
+                </div>
+
+                <div class="cert-card" data-aos="zoom-in" data-aos-delay="500">
+                    <div class="cert-icon">
+                        <i class="fas fa-piggy-bank"></i>
+                    </div>
+                    <h3>Inversión & Emprendimiento</h3>
+                    <p>Programa ABC</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle">¿Conectamos?</span>
+                <h2 class="section-title">Contáctame</h2>
+            </div>
+
+            <div class="contact-content">
+                <div class="contact-info" data-aos="fade-right">
+                    <h3>¡Hablemos!</h3>
+                    <p>
+                        Estoy abierto a oportunidades de trabajo, voluntariados,
+                        proyectos freelance y colaboraciones. ¡No dudes en contactarme!
+                    </p>
+
+                    <div class="contact-items">
+                        <a href="mailto:jjsotomayorv08@gmail.com" class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-details">
+                                <span class="contact-label">Email</span>
+                                <span class="contact-value">jjsotomayorv08@gmail.com</span>
+                            </div>
+                        </a>
+
+                        <a href="https://wa.me/51996620014" target="_blank" class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fab fa-whatsapp"></i>
+                            </div>
+                            <div class="contact-details">
+                                <span class="contact-label">WhatsApp</span>
+                                <span class="contact-value">+51 996 620 014</span>
+                            </div>
+                        </a>
+
+                        <a href="https://www.linkedin.com/in/jorge-joel-sotomayor-villasante/" target="_blank"
+                            class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fab fa-linkedin-in"></i>
+                            </div>
+                            <div class="contact-details">
+                                <span class="contact-label">LinkedIn</span>
+                                <span class="contact-value">jorge-joel-sotomayor-villasante</span>
+                            </div>
+                        </a>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-details">
+                                <span class="contact-label">Ubicación</span>
+                                <span class="contact-value">Arequipa, Perú</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper" data-aos="fade-left">
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" required>
+                            <label for="name">Tu Nombre</label>
+                            <span class="form-line"></span>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" required>
+                            <label for="email">Tu Email</label>
+                            <span class="form-line"></span>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="subject" name="subject" required>
+                            <label for="subject">Asunto</label>
+                            <span class="form-line"></span>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="4" required></textarea>
+                            <label for="message">Mensaje</label>
+                            <span class="form-line"></span>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-submit">
+                            <span>Enviar Mensaje</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="logo-text">JS</span>
+                    <p>Jorge Sotomayor</p>
+                </div>
+                <div class="footer-socials">
+                    <a href="https://www.linkedin.com/in/jorge-joel-sotomayor-villasante/" target="_blank"
+                        aria-label="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="mailto:jjsotomayorv08@gmail.com" aria-label="Email">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                    <a href="https://wa.me/51996620014" target="_blank" aria-label="WhatsApp">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                    <a href="https://github.com" target="_blank" aria-label="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                </div>
+                <p class="footer-copyright">
+                    © 2025 Jorge Sotomayor. Todos los derechos reservados.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#home" class="back-to-top" id="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <!-- Image Lightbox -->
+    <div class="image-lightbox" id="image-lightbox">
+        <button class="lightbox-close" id="lightbox-close">
+            <i class="fas fa-times"></i>
+        </button>
+        <img src="" alt="Project Image" id="lightbox-image">
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
