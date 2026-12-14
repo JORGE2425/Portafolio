@@ -254,7 +254,24 @@
       gsap.from('.perfil__columna .titulo', { opacity: 0, x: 60, duration: 1, scrollTrigger: { trigger: perfil, start: 'top 60%' } });
       gsap.from('.carga', { x: 80, opacity: 0, duration: 0.9, stagger: 0.12, clearProps: 'opacity,transform', scrollTrigger: { trigger: perfil, start: 'top 45%' } });
     });
+    mm.add('(max-width: 1080px) and (min-height: 700px)', function () {
+      ST.create({ trigger: perfil, start: 'top top', end: 'bottom bottom', onUpdate: function (s) {
+        window.__perfil.progreso = s.progress;
+        var i = Math.min(2, Math.floor(s.progress * 3));
+        if (i !== window.__perfil.activa) marcarCarga(i);
+      } });
+      return function () { marcarCarga(0); };
+    });
     mm.add('(max-width: 1080px)', function () {
+      $$('.tramo').forEach(function (t) {
+        var n = t.querySelector('.tramo__dato'), f = t.querySelector('.tramo__img'), tx = t.querySelectorAll('.tramo__texto > *:not(.tramo__logros), .tramo__logros li');
+        if (n) gsap.from(n, { xPercent: -18, opacity: 0, duration: 1, ease: 'expo.out', scrollTrigger: { trigger: t, start: 'top 82%' } });
+        if (f) gsap.fromTo(f, { clipPath: 'inset(0 0 100% 0)', y: 50 }, { clipPath: 'inset(0 0 0% 0)', y: 0, duration: 1.2, ease: 'expo.out', scrollTrigger: { trigger: f, start: 'top 86%' } });
+        if (f && f.querySelector('img')) gsap.fromTo(f.querySelector('img'), { scale: 1.18 }, { scale: 1, ease: 'none', scrollTrigger: { trigger: f, start: 'top bottom', end: 'bottom 30%', scrub: true } });
+        gsap.from(tx, { opacity: 0, x: 26, duration: 0.8, stagger: 0.08, scrollTrigger: { trigger: t.querySelector('.tramo__texto'), start: 'top 86%' } });
+      });
+    });
+    mm.add('(max-width: 1080px) and (max-height: 699px)', function () {
       cargas.forEach(function (c) { c.classList.add('activa'); });
       ST.create({ trigger: perfil, start: 'top bottom', end: 'bottom top', onUpdate: function (s) { window.__perfil.progreso = s.progress; } });
       cargas.forEach(function (c) { gsap.fromTo(c, { y: 40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.8, scrollTrigger: { trigger: c, start: 'top 88%' } }); });
@@ -408,7 +425,7 @@
 (function () {
   var fotos = [].slice.call(document.querySelectorAll('.faena__fotos .foto'));
   if ('IntersectionObserver' in window) {
-    var io = new IntersectionObserver(function (es) { es.forEach(function (e) { e.target.classList.toggle('viva', e.isIntersecting); }); }, { rootMargin: '-22% 0px -22% 0px' });
+    var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('viva'); io.unobserve(e.target); } }); }, { rootMargin: '-12% 0px -12% 0px' });
     fotos.forEach(function (f) { io.observe(f); });
   } else fotos.forEach(function (f) { f.classList.add('viva'); });
   if ('IntersectionObserver' in window && window.matchMedia('(max-width: 1080px)').matches) [].slice.call(document.querySelectorAll('.tramo__img--foto.foto')).forEach(function (f) { io.observe(f); });
@@ -433,7 +450,7 @@
 (function () {
   var obras = [].slice.call(document.querySelectorAll('.obra'));
   if ('IntersectionObserver' in window) {
-    var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) e.target.classList.add('viva'); }); }, { rootMargin: '-25% 0px -25% 0px' });
+    var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) e.target.classList.add('viva'); }); }, { rootMargin: '-12% 0px -12% 0px' });
     obras.forEach(function (o) { io.observe(o.querySelector('.foto')); });
   } else obras.forEach(function (o) { o.querySelector('.foto').classList.add('viva'); });
   if (!window.gsap || !window.ScrollTrigger || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
