@@ -31,7 +31,7 @@ function iniciar() {
   // Tracto + semirremolque cisterna preparados en Blender; créditos en assets/modelos/CREDITOS.md
   const camion = new THREE.Group();
   const BRILLO = { White_Light: [0xfff0cc, 3.2], Yellow_Loght_Black: [0xffc46b, 2.4], Red_Light_Back: [0xd83a2a, 2.2], Rear_Light: [0xd83a2a, 2.2] };
-  new GLTFLoader().load('assets/modelos/cisterna.glb', (gltf) => {
+  new GLTFLoader().load('assets/modelos/cisterna-ligero.glb', (gltf) => {
     const modelo = gltf.scene;
     modelo.traverse((o) => {
       if (!o.isMesh) return;
