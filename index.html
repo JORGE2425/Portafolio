@@ -1,1093 +1,385 @@
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description"
-        content="Portafolio profesional de Jorge Sotomayor - Tecnología, Producto, Datos y Gestión de Proyectos">
-    <meta name="keywords"
-        content="Jorge Sotomayor, Ingeniería Industrial, Tecnología, Datos, Power BI, Python, Gestión de Proyectos">
-    <meta name="author" content="Jorge Sotomayor">
-    <title>Jorge Sotomayor | Portafolio Profesional</title>
-
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap"
-        rel="stylesheet">
-
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-
-    <!-- AOS Animation Library -->
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-
-    <!-- Custom CSS -->
-    <link rel="stylesheet" href="css/styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jorge Sotomayor · Seguridad y datos en minería y transporte</title>
+  <meta name="description" content="Lo que hice y lo que sé hacer: seguridad, salud ocupacional, medio ambiente y calidad en el transporte de concentrado para la gran minería del sur del Perú, combinados con análisis de datos, automatización e IA.">
+  <meta name="theme-color" content="#06121A">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Jorge Sotomayor · Seguridad y datos en minería">
+  <meta property="og:description" content="Seguridad, salud ocupacional, medio ambiente y calidad en minería y transporte, con datos e IA.">
+  <meta property="og:image" content="assets/img/og.jpg">
+  <meta property="og:locale" content="es_PE">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/img/tajo-nocturno.webp" as="image" media="(min-width: 761px)">
+  <link rel="preload" href="assets/img/tajo-nocturno-movil.webp" as="image" media="(max-width: 760px)">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.classList.add('js');</script>
 </head>
-
 <body>
-    <!-- Cursor personalizado -->
-    <div class="cursor"></div>
-    <div class="cursor-follower"></div>
+  <div class="ambiente" aria-hidden="true"><span></span><span></span><span></span></div>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
 
-    <!-- Particles Background -->
-    <div id="particles-js"></div>
-
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="nav-container">
-            <a href="#home" class="nav-logo">
-                <span class="logo-text">JS</span>
-            </a>
-            <div class="nav-menu" id="nav-menu">
-                <a href="#home" class="nav-link active">Inicio</a>
-                <a href="#about" class="nav-link">Sobre Mí</a>
-                <a href="#experience" class="nav-link">Experiencia</a>
-                <a href="#projects" class="nav-link">Proyectos</a>
-                <a href="#skills" class="nav-link">Habilidades</a>
-                <a href="#certifications" class="nav-link">Certificaciones</a>
-                <a href="#contact" class="nav-link">Contacto</a>
-            </div>
-            <div class="nav-toggle" id="nav-toggle">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
-        </div>
+  <header class="cabina" id="cabina">
+    <a class="marca" href="#inicio">Jorge <em>Sotomayor</em></a>
+    <nav class="ruta-nav" aria-label="Secciones">
+      <ul>
+        <li><a href="#campo">Qué hago</a></li>
+        <li><a href="#perfil">Habilidades</a></li>
+        <li><a href="#trayectoria">Trayectoria</a></li>
+        <li><a href="#placas">Certificados</a></li>
+        <li><a href="#estudio">Estudio</a></li>
+      </ul>
     </nav>
-
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="hero-content">
-            <div class="hero-image-container" data-aos="zoom-in" data-aos-duration="1000">
-                <div class="hero-image-wrapper">
-                    <img src="assets/img/profile.jpg" alt="Jorge Sotomayor" class="hero-image">
-                    <div class="hero-image-border"></div>
-                    <div class="hero-image-glow"></div>
-                </div>
-                <div class="status-badge">
-                    <span class="status-dot"></span>
-                    Disponible para oportunidades
-                </div>
-            </div>
-
-            <div class="hero-text" data-aos="fade-up" data-aos-delay="200">
-                <p class="hero-greeting">¡Hola! Soy</p>
-                <h1 class="hero-title">
-                    <span class="name-first">Jorge</span>
-                    <span class="name-last">Sotomayor</span>
-                </h1>
-                <div class="hero-subtitle-container">
-                    <span class="hero-subtitle-prefix">›</span>
-                    <h2 class="hero-subtitle" id="typewriter"></h2>
-                    <span class="typewriter-cursor">|</span>
-                </div>
-                <p class="hero-description">
-                    Estudiante de Ingeniería Industrial con pasión por la
-                    <span class="highlight">transformación digital</span> y la
-                    <span class="highlight">toma de decisiones basada en datos</span>.
-                </p>
-
-                <div class="hero-stats">
-                    <div class="stat-item" data-aos="fade-up" data-aos-delay="400">
-                        <span class="stat-number" data-count="20">0</span>
-                        <span class="stat-label">Top % Universidad</span>
-                    </div>
-                    <div class="stat-item" data-aos="fade-up" data-aos-delay="500">
-                        <span class="stat-number" data-count="4">0</span>
-                        <span class="stat-label">Experiencias</span>
-                    </div>
-                    <div class="stat-item" data-aos="fade-up" data-aos-delay="600">
-                        <span class="stat-number" data-count="10">0</span>
-                        <span class="stat-label">Certificaciones</span>
-                    </div>
-                </div>
-
-                <div class="hero-cta" data-aos="fade-up" data-aos-delay="700">
-                    <a href="#contact" class="btn btn-primary">
-                        <span>Contáctame</span>
-                        <i class="fas fa-arrow-right"></i>
-                    </a>
-                    <a href="#projects" class="btn btn-secondary">
-                        <span>Ver Proyectos</span>
-                        <i class="fas fa-briefcase"></i>
-                    </a>
-                </div>
-
-                <div class="hero-socials" data-aos="fade-up" data-aos-delay="800">
-                    <a href="https://www.linkedin.com/in/jorge-joel-sotomayor-villasante/" target="_blank"
-                        class="social-link" aria-label="LinkedIn">
-                        <i class="fab fa-linkedin-in"></i>
-                    </a>
-                    <a href="mailto:jjsotomayorv08@gmail.com" class="social-link" aria-label="Email">
-                        <i class="fas fa-envelope"></i>
-                    </a>
-                    <a href="https://wa.me/51996620014" target="_blank" class="social-link" aria-label="WhatsApp">
-                        <i class="fab fa-whatsapp"></i>
-                    </a>
-                    <a href="https://github.com" target="_blank" class="social-link" aria-label="GitHub">
-                        <i class="fab fa-github"></i>
-                    </a>
-                </div>
-            </div>
-        </div>
-
-        <div class="scroll-indicator">
-            <span>Scroll</span>
-            <div class="scroll-line"></div>
-        </div>
-    </section>
-
-    <!-- About Section -->
-    <section id="about" class="about section">
-        <div class="container">
-            <div class="section-header" data-aos="fade-up">
-                <span class="section-subtitle">Conóceme</span>
-                <h2 class="section-title">Sobre Mí</h2>
-            </div>
-
-            <div class="about-content">
-                <div class="about-text" data-aos="fade-right">
-                    <p class="about-intro">
-                        Soy un estudiante de <strong>Ingeniería Industrial</strong> en la Universidad Nacional de San
-                        Agustín,
-                        actualmente en el <strong>9.º semestre</strong> y parte del <strong>quinto superior (Top
-                            20%)</strong>.
-                    </p>
-                    <p>
-                        Mi experiencia abarca el desarrollo de soluciones web, optimización de procesos y liderazgo de
-                        equipos
-                        multidisciplinarios. Tengo una base sólida en <strong>Python, Power BI, WordPress</strong> y
-                        análisis
-                        financiero, con un fuerte interés en la transformación digital.
-                    </p>
-                    <div class="about-info">
-                        <div class="info-item">
-                            <i class="fas fa-map-marker-alt"></i>
-                            <span>Arequipa, Perú</span>
-                        </div>
-                        <div class="info-item">
-                            <i class="fas fa-graduation-cap"></i>
-                            <span>Egreso: 2026</span>
-                        </div>
-                        <div class="info-item">
-                            <i class="fas fa-language"></i>
-                            <span>Español (Nativo) | Inglés (Intermedio)</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="about-cards" data-aos="fade-left">
-                    <div class="about-card">
-                        <div class="card-icon">
-                            <i class="fas fa-laptop-code"></i>
-                        </div>
-                        <h3>Tecnología & Producto</h3>
-                        <p>Desarrollo web, optimización de plataformas digitales y soluciones tecnológicas innovadoras.
-                        </p>
-                    </div>
-                    <div class="about-card">
-                        <div class="card-icon">
-                            <i class="fas fa-chart-line"></i>
-                        </div>
-                        <h3>Datos & Análisis</h3>
-                        <p>Visualización de datos, dashboards interactivos y análisis para la toma de decisiones.</p>
-                    </div>
-                    <div class="about-card">
-                        <div class="card-icon">
-                            <i class="fas fa-tasks"></i>
-                        </div>
-                        <h3>Gestión de Proyectos</h3>
-                        <p>Liderazgo de equipos, metodologías PMI y coordinación de proyectos complejos.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Experience Section -->
-    <section id="experience" class="experience section">
-        <div class="container">
-            <div class="section-header" data-aos="fade-up">
-                <span class="section-subtitle">Mi Trayectoria</span>
-                <h2 class="section-title">Experiencia Profesional</h2>
-            </div>
-
-            <div class="timeline">
-                <div class="timeline-item" data-aos="fade-up" data-aos-delay="100">
-                    <div class="timeline-marker"></div>
-                    <div class="timeline-content">
-                        <div class="timeline-header">
-                            <span class="timeline-date">
-                                <i class="fas fa-calendar-alt"></i>
-                                Abril 2025 – Presente
-                            </span>
-                            <span class="timeline-badge current">Actual</span>
-                        </div>
-                        <h3 class="timeline-title">Subdirector de Finanzas y Logística</h3>
-                        <h4 class="timeline-company">
-                            <i class="fas fa-building"></i>
-                            CEDIPRO INGENIA UNSA
-                        </h4>
-                        <ul class="timeline-list">
-                            <li>Colaboré en la planificación estratégica financiera y operativa</li>
-                            <li>Implementé mejoras en procesos administrativos y logísticos</li>
-                            <li>Coordiné áreas financieras y logísticas para objetivos institucionales</li>
-                        </ul>
-                        <div class="timeline-tags">
-                            <span class="tag">Finanzas</span>
-                            <span class="tag">Logística</span>
-                            <span class="tag">Planificación</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="timeline-item" data-aos="fade-up" data-aos-delay="200">
-                    <div class="timeline-marker"></div>
-                    <div class="timeline-content">
-                        <div class="timeline-header">
-                            <span class="timeline-date">
-                                <i class="fas fa-calendar-alt"></i>
-                                Octubre 2024 – Presente
-                            </span>
-                            <span class="timeline-badge current">Actual</span>
-                        </div>
-                        <h3 class="timeline-title">Miembro del Área de Tecnología & Producto</h3>
-                        <h4 class="timeline-company">
-                            <i class="fas fa-globe"></i>
-                            Impact Startup Competition (ISC LATAM)
-                        </h4>
-                        <ul class="timeline-list">
-                            <li>Desarrollé y optimicé la página web principal con WordPress</li>
-                            <li>Implementé mejoras digitales optimizando usabilidad y flujos de trabajo</li>
-                            <li>Coordiné con equipos de Tecnología, Diseño y Operaciones</li>
-                        </ul>
-                        <div class="timeline-tags">
-                            <span class="tag">WordPress</span>
-                            <span class="tag">UX/UI</span>
-                            <span class="tag">Desarrollo Web</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="timeline-item" data-aos="fade-up" data-aos-delay="300">
-                    <div class="timeline-marker"></div>
-                    <div class="timeline-content">
-                        <div class="timeline-header">
-                            <span class="timeline-date">
-                                <i class="fas fa-calendar-alt"></i>
-                                2024
-                            </span>
-                        </div>
-                        <h3 class="timeline-title">Director del Proyecto – "Rumbo al CAPM"</h3>
-                        <h4 class="timeline-company">
-                            <i class="fas fa-building"></i>
-                            CEDIPRO INGENIA UNSA
-                        </h4>
-                        <ul class="timeline-list">
-                            <li>Diseñé programa de capacitación basado en PMBOK® 7.ª edición</li>
-                            <li>Capacité a <strong>150 estudiantes</strong> para certificación CAPM</li>
-                            <li>Supervisé planificación de recursos y cronograma del proyecto</li>
-                        </ul>
-                        <div class="timeline-tags">
-                            <span class="tag">PMI</span>
-                            <span class="tag">PMBOK</span>
-                            <span class="tag">Liderazgo</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="timeline-item" data-aos="fade-up" data-aos-delay="400">
-                    <div class="timeline-marker"></div>
-                    <div class="timeline-content">
-                        <div class="timeline-header">
-                            <span class="timeline-date">
-                                <i class="fas fa-calendar-alt"></i>
-                                2024
-                            </span>
-                        </div>
-                        <h3 class="timeline-title">Analista Financiero</h3>
-                        <h4 class="timeline-company">
-                            <i class="fas fa-building"></i>
-                            CEDIPRO INGENIA UNSA
-                        </h4>
-                        <ul class="timeline-list">
-                            <li>Realicé diagnósticos financieros y optimicé recursos en <strong>20%</strong></li>
-                            <li>Elaboré informes financieros para gestión presupuestaria</li>
-                            <li>Dirigí logística operativa de actividades institucionales</li>
-                        </ul>
-                        <div class="timeline-tags">
-                            <span class="tag">Análisis Financiero</span>
-                            <span class="tag">KPIs</span>
-                            <span class="tag">Presupuestos</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Projects Section -->
-    <section id="projects" class="projects section">
-        <div class="container">
-            <div class="section-header" data-aos="fade-up">
-                <span class="section-subtitle">Mi Trabajo</span>
-                <h2 class="section-title">Proyectos Destacados</h2>
-            </div>
-
-            <!-- Dual Carousels Container -->
-            <div class="dual-carousels-wrapper">
-
-                <!-- Academic Projects Carousel -->
-                <div class="carousel-column" data-aos="fade-right" data-aos-delay="200">
-                    <div class="carousel-header">
-                        <div class="carousel-icon">
-                            <i class="fas fa-graduation-cap"></i>
-                        </div>
-                        <h3>Proyectos Académicos</h3>
-                        <span class="carousel-count">5 proyectos</span>
-                    </div>
-
-                    <div class="carousel-3d" id="academic-carousel">
-                        <div class="carousel-3d-container">
-                            <!-- Academic Project 1: Rumbo al CAPM -->
-                            <div class="carousel-3d-slide active">
-                                <div class="project-card-3d">
-                                    <div class="project-card-image">
-                                        <img src="assets/projects/rumbo-capm.jpg" alt="Rumbo al CAPM - Ponencia PMI">
-                                    </div>
-                                    <div class="project-card-inner">
-                                        <div class="role-badge director">
-                                            <i class="fas fa-crown"></i> Director de Proyecto
-                                        </div>
-                                        <h4>Rumbo al CAPM</h4>
-                                        <p class="project-org">CEDIPRO INGENIA UNSA</p>
-                                        <p class="project-desc">
-                                            Programa integral de capacitación basado en la Guía PMBOK® 7.ª edición para
-                                            preparar a profesionales hacia la certificación CAPM del PMI. Gestión
-                                            completa de 150 participantes, coordinación de instructores, desarrollo de
-                                            materiales didácticos y seguimiento del progreso de los asistentes.
-                                        </p>
-                                        <div class="project-tags">
-                                            <span>PMI</span>
-                                            <span>PMBOK 7</span>
-                                            <span>CAPM</span>
-                                            <span>Liderazgo</span>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <!-- Academic Project 2: CONEMAGP 2025 -->
-                            <div class="carousel-3d-slide">
-                                <div class="project-card-3d">
-                                    <div class="project-card-image">
-                                        <img src="assets/projects/conemagp.jpg"
-                                            alt="CONEMAGP 2025 - Congreso Gestión de Proyectos">
-                                    </div>
-                                    <div class="project-card-inner">
-                                        <div class="role-badge subdirector">
-                                            <i class="fas fa-star"></i> Subdirector de Ventas
-                                        </div>
-                                        <h4>CONEMAGP 2025</h4>
-                                        <p class="project-org">Congreso Macroregional de Gestión de Proyectos</p>
-                                        <p class="project-desc">
-                                            Planificación y ejecución de estrategias comerciales para el Congreso
-                                            Macroregional. Diseño de paquetes de patrocinio, gestión de entradas
-                                            corporativas, coordinación con equipos de marketing y logística, análisis de
-                                            métricas de conversión, y cumplimiento de objetivos de recaudación.
-                                        </p>
-                                        <div class="project-tags">
-                                            <span>Ventas B2B</span>
-                                            <span>Estrategia</span>
-                                            <span>Gestión</span>
-                                            <span>Networking</span>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <!-- Academic Project 3: CI XPLORA 2da Edición -->
-                            <div class="carousel-3d-slide">
-                                <div class="project-card-3d">
-                                    <div class="project-card-image">
-                                        <img src="assets/projects/ci-xplora.png" alt="CI XPLORA - Evento Virtual">
-                                    </div>
-                                    <div class="project-card-inner">
-                                        <div class="role-badge director">
-                                            <i class="fas fa-crown"></i> Director de Proyecto
-                                        </div>
-                                        <h4>CI XPLORA 2da Edición</h4>
-                                        <p class="project-org">CEDIPRO INGENIA UNSA</p>
-                                        <p class="project-desc">
-                                            Evento virtual de 2 días con alcance internacional. Día 1: Ciclo de
-                                            conferencias sobre Talento Humano con ponentes de México, Colombia y Perú.
-                                            Día 2: Panel de Proyectos Tecnológicos enfocado en innovación y
-                                            transformación digital. Gestión de streaming, coordinación de speakers y
-                                            moderación.
-                                        </p>
-                                        <div class="project-tags">
-                                            <span>Evento Virtual</span>
-                                            <span>Talento Humano</span>
-                                            <span>Tech</span>
-                                            <span>Internacional</span>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <!-- Academic Project 4: Talent & Skills Volunteer Week -->
-                            <div class="carousel-3d-slide">
-                                <div class="project-card-3d">
-                                    <div class="project-card-image">
-                                        <img src="assets/projects/talent-skills.png"
-                                            alt="Talent & Skills Volunteer Week - IEEE WIE">
-                                    </div>
-                                    <div class="project-card-inner">
-                                        <div class="role-badge speaker">
-                                            <i class="fas fa-microphone"></i> Tallerista
-                                        </div>
-                                        <h4>Talent & Skills Volunteer Week</h4>
-                                        <p class="project-org">IEEE Women in Engineering UNSA</p>
-                                        <p class="project-desc">
-                                            Facilitador del taller "Gestión Efectiva de Presupuestos y Operaciones en
-                                            Eventos". Metodología práctica aplicando técnicas de planificación
-                                            financiera, control de costos, gestión de proveedores y optimización
-                                            logística para la organización exitosa de eventos académicos y
-                                            profesionales.
-                                        </p>
-                                        <div class="project-tags">
-                                            <span>IEEE</span>
-                                            <span>Finanzas</span>
-                                            <span>Capacitación</span>
-                                            <span>Eventos</span>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <!-- Academic Project 5: AI Career Boost -->
-                            <div class="carousel-3d-slide">
-                                <div class="project-card-3d">
-                                    <div class="project-card-image">
-                                        <img src="assets/projects/ai-career-boost.png"
-                                            alt="AI Career Boost - NXTEP Innova Ulima">
-                                    </div>
-                                    <div class="project-card-inner">
-                                        <div class="role-badge team">
-                                            <i class="fas fa-users"></i> Equipo Organizador
-                                        </div>
-                                        <h4>AI Career Boost</h4>
-                                        <p class="project-org">NXTEP - Área de Events</p>
-                                        <p class="project-desc">
-                                            Evento enfocado en potenciar la empleabilidad universitaria mediante
-                                            Inteligencia Artificial. Colaboración estratégica con Innova Ulima.
-                                            Organización de conferencias magistrales, paneles de discusión con expertos
-                                            de la industria tech, y talleres prácticos sobre herramientas de IA para la
-                                            búsqueda de empleo.
-                                        </p>
-                                        <div class="project-tags">
-                                            <span>IA</span>
-                                            <span>Empleabilidad</span>
-                                            <span>Tech</span>
-                                            <span>NXTEP</span>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- 3D Carousel Controls -->
-                        <button class="carousel-3d-btn prev" aria-label="Anterior">
-                            <i class="fas fa-chevron-left"></i>
-                        </button>
-                        <button class="carousel-3d-btn next" aria-label="Siguiente">
-                            <i class="fas fa-chevron-right"></i>
-                        </button>
-                        <div class="carousel-3d-dots"></div>
-                    </div>
-                </div>
-
-                <!-- Technological Projects Carousel -->
-                <div class="carousel-column" data-aos="fade-left" data-aos-delay="400">
-                    <div class="carousel-header tech">
-                        <div class="carousel-icon">
-                            <i class="fas fa-code"></i>
-                        </div>
-                        <h3>Proyectos Tecnológicos</h3>
-                        <span class="carousel-count">6 proyectos</span>
-                    </div>
-
-                    <div class="carousel-3d" id="tech-carousel">
-                        <div class="carousel-3d-container">
-                            <!-- Tech Project 1: FinanzApp Pro -->
-                            <div class="carousel-3d-slide active">
-                                <div class="project-card-3d tech">
-                                    <div class="project-card-image">
-                                        <img src="assets/projects/finanzapp-1.png" alt="FinanzApp Pro - Dashboard"
-                                            data-gallery="[&quot;assets/projects/finanzapp-1.png&quot;, &quot;assets/projects/finanzapp-2.png&quot;]">
-                                    </div>
-                                    <div class="project-card-inner">
-                                        <div class="tech-badge">
-                                            <i class="fas fa-laptop-code"></i> Full-Stack
-                                        </div>
-                                        <h4>FinanzApp Pro</h4>
-                                        <p class="project-category-label">FinTech • Finanzas Personales</p>
-                                        <p class="project-desc">
-                                            Aplicación web responsive para gestión de finanzas personales. Dashboard con
-                                            KPIs en tiempo real (Ingresos, Egresos, Balance, Deudas). CRUD completo de
-                                            transacciones, gestión de deudas bidireccional ("Me Deben"/"Yo Debo"),
-                                            gráficos interactivos con Chart.js, y diseño responsive con tema oscuro.
-                                        </p>
-                                        <div class="project-tech-stack">
-                                            <span><i class="fab fa-google"></i> Apps Script</span>
-                                            <span><i class="fab fa-js"></i> JavaScript</span>
-                                            <span><i class="fas fa-chart-pie"></i> Chart.js</span>
-                                            <span><i class="fab fa-html5"></i> HTML/CSS</span>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <!-- Tech Project 2: WhatsApp Automation -->
-                            <div class="carousel-3d-slide">
-                                <div class="project-card-3d tech">
-                                    <div class="project-card-image">
-                                        <img src="assets/projects/whatsapp-1.png" alt="WhatsApp Automation System"
-                                            data-gallery="[&quot;assets/projects/whatsapp-1.png&quot;, &quot;assets/projects/whatsapp-2.png&quot;]">
-                                    </div>
-                                    <div class="project-card-inner">
-                                        <div class="tech-badge">
-                                            <i class="fas fa-laptop-code"></i> Full-Stack
-                                        </div>
-                                        <h4>WhatsApp Automation System</h4>
-                                        <p class="project-category-label">Automation • Mensajería Masiva</p>
-                                        <p class="project-desc">
-                                            Sistema empresarial de envío masivo de mensajes vía WhatsApp Web. Incluye
-                                            gestión de contactos con Excel/CSV, plantillas personalizables con variables
-                                            dinámicas, programación de mensajes con Node-Cron, dashboard con
-                                            estadísticas en tiempo real y comunicación bidireccional con Socket.IO.
-                                        </p>
-                                        <div class="project-tech-stack">
-                                            <span><i class="fab fa-node-js"></i> Node.js</span>
-                                            <span><i class="fas fa-plug"></i> Socket.IO</span>
-                                            <span><i class="fab fa-whatsapp"></i> WA Web.js</span>
-                                            <span><i class="fas fa-server"></i> Express</span>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <!-- Tech Project 3: Prezi to PDF -->
-                            <div class="carousel-3d-slide">
-                                <div class="project-card-3d tech">
-                                    <div class="project-card-image">
-                                        <img src="assets/projects/prezi-pdf.png" alt="Prezi to PDF Converter">
-                                    </div>
-                                    <div class="project-card-inner">
-                                        <div class="tech-badge">
-                                            <i class="fas fa-robot"></i> Automation
-                                        </div>
-                                        <h4>Prezi to PDF Converter</h4>
-                                        <p class="project-category-label">Web Scraping • Automatización</p>
-                                        <p class="project-desc">
-                                            Script de automatización con Selenium WebDriver que captura presentaciones
-                                            Prezi frame por frame. Detección inteligente de fin de presentación mediante
-                                            comparación de hashes de imagen, procesamiento con Pillow para optimización,
-                                            y generación de PDFs de alta calidad con FPDF.
-                                        </p>
-                                        <div class="project-tech-stack">
-                                            <span><i class="fab fa-python"></i> Python</span>
-                                            <span><i class="fas fa-robot"></i> Selenium</span>
-                                            <span><i class="fas fa-image"></i> Pillow</span>
-                                            <span><i class="fas fa-file-pdf"></i> FPDF</span>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <!-- Tech Project 4: Dashboard Ingenia -->
-                            <div class="carousel-3d-slide">
-                                <div class="project-card-3d tech">
-                                    <div class="project-card-image">
-                                        <img src="assets/projects/dashboard-ingenia-1.png"
-                                            alt="Dashboard Flujo de Dinero INGENIA"
-                                            data-gallery="[&quot;assets/projects/dashboard-ingenia-1.png&quot;, &quot;assets/projects/dashboard-ingenia-2.png&quot;]">
-                                    </div>
-                                    <div class="project-card-inner">
-                                        <div class="tech-badge">
-                                            <i class="fas fa-chart-bar"></i> Data Analytics
-                                        </div>
-                                        <h4>Dashboard Flujo de Dinero INGENIA</h4>
-                                        <p class="project-category-label">Business Intelligence • Visualización</p>
-                                        <p class="project-desc">
-                                            Dashboard profesional para CEDIPRO INGENIA UNSA con 8 KPIs ejecutivos, 7
-                                            gráficos interactivos (barras, líneas, dona, área), filtros dinámicos por
-                                            fechas/categorías, sistema de alertas automáticas por umbrales, y
-                                            exportación completa a PDF con html2pdf.js.
-                                        </p>
-                                        <div class="project-tech-stack">
-                                            <span><i class="fab fa-js"></i> JavaScript</span>
-                                            <span><i class="fas fa-chart-pie"></i> Chart.js</span>
-                                            <span><i class="fab fa-google"></i> Sheets API</span>
-                                            <span><i class="fas fa-file-pdf"></i> html2pdf</span>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <!-- Tech Project 5: HMI SCADA -->
-                            <div class="carousel-3d-slide">
-                                <div class="project-card-3d tech">
-                                    <div class="project-card-image">
-                                        <img src="assets/projects/hmi-scada-1.png"
-                                            alt="HMI SCADA - Purificación Sanguínea"
-                                            data-gallery="[&quot;assets/projects/hmi-scada-1.png&quot;, &quot;assets/projects/hmi-scada-2.png&quot;]">
-                                    </div>
-                                    <div class="project-card-inner">
-                                        <div class="tech-badge">
-                                            <i class="fas fa-industry"></i> Industrial
-                                        </div>
-                                        <h4>HMI SCADA - Purificación Sanguínea</h4>
-                                        <p class="project-category-label">Control Industrial • Monitoreo</p>
-                                        <p class="project-desc">
-                                            Interfaz Humano-Máquina (HMI) para monitoreo en tiempo real de sistema de
-                                            purificación sanguínea. Incluye gauges analógicos animados, gráficos de
-                                            tendencias con Matplotlib, panel de alarmas con clasificación por severidad,
-                                            registro histórico de datos en CSV, y reportes automáticos.
-                                        </p>
-                                        <div class="project-tech-stack">
-                                            <span><i class="fab fa-python"></i> Python</span>
-                                            <span><i class="fas fa-window-maximize"></i> Tkinter</span>
-                                            <span><i class="fas fa-chart-area"></i> Matplotlib</span>
-                                            <span><i class="fas fa-database"></i> CSV</span>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <!-- Tech Project 6: Cerebro CV -->
-                            <div class="carousel-3d-slide">
-                                <div class="project-card-3d tech">
-                                    <div class="project-card-image">
-                                        <img src="assets/projects/cerebro-cv.png"
-                                            alt="Cerebro CV - Gestión Inteligente">
-                                    </div>
-                                    <div class="project-card-inner">
-                                        <div class="tech-badge">
-                                            <i class="fas fa-robot"></i> AI/ML
-                                        </div>
-                                        <h4>Cerebro CV - Gestión Inteligente</h4>
-                                        <p class="project-category-label">Inteligencia Artificial • HR Tech</p>
-                                        <p class="project-desc">
-                                            Plataforma integral de gestión de CVs potenciada por IA. Extracción
-                                            automática de datos con OCR (Tesseract), procesamiento de lenguaje natural
-                                            con spaCy, matching inteligente con vacantes usando embeddings, generación
-                                            de currículums optimizados para ATS con LaTeX, y análisis de compatibilidad
-                                            con OpenAI GPT-4.
-                                        </p>
-                                        <div class="project-tech-stack">
-                                            <span><i class="fab fa-python"></i> FastAPI</span>
-                                            <span><i class="fab fa-react"></i> React</span>
-                                            <span><i class="fas fa-brain"></i> OpenAI</span>
-                                            <span><i class="fab fa-docker"></i> Docker</span>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- 3D Carousel Controls -->
-                        <button class="carousel-3d-btn prev" aria-label="Anterior">
-                            <i class="fas fa-chevron-left"></i>
-                        </button>
-                        <button class="carousel-3d-btn next" aria-label="Siguiente">
-                            <i class="fas fa-chevron-right"></i>
-                        </button>
-                        <div class="carousel-3d-dots"></div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-
-    <!-- Skills Section -->
-    <section id="skills" class="skills section">
-        <div class="container">
-            <div class="section-header" data-aos="fade-up">
-                <span class="section-subtitle">Mis Competencias</span>
-                <h2 class="section-title">Habilidades</h2>
-            </div>
-
-            <div class="skills-content">
-                <div class="skills-category" data-aos="fade-up" data-aos-delay="100">
-                    <h3 class="category-title">
-                        <i class="fas fa-code"></i>
-                        Programación & Datos
-                    </h3>
-                    <div class="skills-grid">
-                        <div class="skill-item">
-                            <div class="skill-icon">
-                                <i class="fab fa-python"></i>
-                            </div>
-                            <span class="skill-name">Python</span>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-icon">
-                                <i class="fas fa-chart-pie"></i>
-                            </div>
-                            <span class="skill-name">Power BI</span>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-icon">
-                                <i class="fas fa-database"></i>
-                            </div>
-                            <span class="skill-name">SQL</span>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-icon">
-                                <i class="fas fa-file-excel"></i>
-                            </div>
-                            <span class="skill-name">Excel Avanzado</span>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-icon">
-                                <i class="fab fa-github"></i>
-                            </div>
-                            <span class="skill-name">GitHub</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="skills-category" data-aos="fade-up" data-aos-delay="200">
-                    <h3 class="category-title">
-                        <i class="fas fa-globe"></i>
-                        Desarrollo Web
-                    </h3>
-                    <div class="skills-grid">
-                        <div class="skill-item">
-                            <div class="skill-icon">
-                                <i class="fab fa-wordpress"></i>
-                            </div>
-                            <span class="skill-name">WordPress</span>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-icon">
-                                <i class="fab fa-html5"></i>
-                            </div>
-                            <span class="skill-name">HTML5</span>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-icon">
-                                <i class="fab fa-css3-alt"></i>
-                            </div>
-                            <span class="skill-name">CSS3</span>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-icon">
-                                <i class="fab fa-js-square"></i>
-                            </div>
-                            <span class="skill-name">JavaScript</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="skills-category" data-aos="fade-up" data-aos-delay="300">
-                    <h3 class="category-title">
-                        <i class="fas fa-briefcase"></i>
-                        Gestión & Finanzas
-                    </h3>
-                    <div class="skills-grid">
-                        <div class="skill-item">
-                            <div class="skill-icon">
-                                <i class="fas fa-tasks"></i>
-                            </div>
-                            <span class="skill-name">PMI / PMBOK</span>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-icon">
-                                <i class="fas fa-industry"></i>
-                            </div>
-                            <span class="skill-name">SAP S/4HANA</span>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-icon">
-                                <i class="fas fa-chart-line"></i>
-                            </div>
-                            <span class="skill-name">Análisis KPIs</span>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-icon">
-                                <i class="fas fa-coins"></i>
-                            </div>
-                            <span class="skill-name">Presupuestos</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="skills-category" data-aos="fade-up" data-aos-delay="400">
-                    <h3 class="category-title">
-                        <i class="fas fa-users"></i>
-                        Habilidades Blandas
-                    </h3>
-                    <div class="skills-grid soft-skills">
-                        <div class="skill-item soft">
-                            <i class="fas fa-crown"></i>
-                            <span class="skill-name">Liderazgo</span>
-                        </div>
-                        <div class="skill-item soft">
-                            <i class="fas fa-comments"></i>
-                            <span class="skill-name">Comunicación</span>
-                        </div>
-                        <div class="skill-item soft">
-                            <i class="fas fa-puzzle-piece"></i>
-                            <span class="skill-name">Resolución de Problemas</span>
-                        </div>
-                        <div class="skill-item soft">
-                            <i class="fas fa-handshake"></i>
-                            <span class="skill-name">Trabajo en Equipo</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Certifications Section -->
-    <section id="certifications" class="certifications section">
-        <div class="container">
-            <div class="section-header" data-aos="fade-up">
-                <span class="section-subtitle">Formación Continua</span>
-                <h2 class="section-title">Certificaciones</h2>
-            </div>
-
-            <div class="certifications-grid">
-                <div class="cert-card" data-aos="zoom-in" data-aos-delay="100">
-                    <div class="cert-icon">
-                        <i class="fas fa-user-tie"></i>
-                    </div>
-                    <h3>El Líder Data-Driven</h3>
-                    <p>KLUSTOMER</p>
-                </div>
-
-                <div class="cert-card" data-aos="zoom-in" data-aos-delay="150">
-                    <div class="cert-icon">
-                        <i class="fas fa-database"></i>
-                    </div>
-                    <h3>SQL Básico</h3>
-                    <p>WE Educación Ejecutiva • Microsoft Partner</p>
-                </div>
-
-                <div class="cert-card" data-aos="zoom-in" data-aos-delay="200">
-                    <div class="cert-icon">
-                        <i class="fas fa-file-excel"></i>
-                    </div>
-                    <h3>Excel con Macros</h3>
-                    <p>WE Educación Ejecutiva • Microsoft Partner</p>
-                </div>
-
-                <div class="cert-card" data-aos="zoom-in" data-aos-delay="250">
-                    <div class="cert-icon">
-                        <i class="fab fa-python"></i>
-                    </div>
-                    <h3>Python Fundamentals</h3>
-                    <p>WE Educación Ejecutiva • Microsoft Partner</p>
-                </div>
-
-                <div class="cert-card" data-aos="zoom-in" data-aos-delay="300">
-                    <div class="cert-icon">
-                        <i class="fas fa-project-diagram"></i>
-                    </div>
-                    <h3>Fundamentos PMI</h3>
-                    <p>Universidad Nacional de Ingeniería (UNI)</p>
-                </div>
-
-                <div class="cert-card" data-aos="zoom-in" data-aos-delay="350">
-                    <div class="cert-icon">
-                        <i class="fas fa-calculator"></i>
-                    </div>
-                    <h3>Contabilidad Financiera con ERP</h3>
-                    <p>WE Educación Ejecutiva • Microsoft Partner</p>
-                </div>
-
-                <div class="cert-card" data-aos="zoom-in" data-aos-delay="375">
-                    <div class="cert-icon">
-                        <i class="fas fa-industry"></i>
-                    </div>
-                    <h3>SAP S/4 HANA FI</h3>
-                    <p>WE Educación Ejecutiva • SAP Partner</p>
-                </div>
-
-                <div class="cert-card" data-aos="zoom-in" data-aos-delay="400">
-                    <div class="cert-icon">
-                        <i class="fas fa-award"></i>
-                    </div>
-                    <h3>Microsoft Excel</h3>
-                    <p>Datux • Básico, Intermedio y Avanzado</p>
-                </div>
-
-                <div class="cert-card" data-aos="zoom-in" data-aos-delay="450">
-                    <div class="cert-icon">
-                        <i class="fas fa-chart-bar"></i>
-                    </div>
-                    <h3>Power BI</h3>
-                    <p>WE Educación Ejecutiva • Microsoft Partner</p>
-                </div>
-
-                <div class="cert-card" data-aos="zoom-in" data-aos-delay="500">
-                    <div class="cert-icon">
-                        <i class="fas fa-piggy-bank"></i>
-                    </div>
-                    <h3>Inversión & Emprendimiento</h3>
-                    <p>Programa ABC</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="contact section">
-        <div class="container">
-            <div class="section-header" data-aos="fade-up">
-                <span class="section-subtitle">¿Conectamos?</span>
-                <h2 class="section-title">Contáctame</h2>
-            </div>
-
-            <div class="contact-content">
-                <div class="contact-info" data-aos="fade-right">
-                    <h3>¡Hablemos!</h3>
-                    <p>
-                        Estoy abierto a oportunidades de trabajo, voluntariados,
-                        proyectos freelance y colaboraciones. ¡No dudes en contactarme!
-                    </p>
-
-                    <div class="contact-items">
-                        <a href="mailto:jjsotomayorv08@gmail.com" class="contact-item">
-                            <div class="contact-icon">
-                                <i class="fas fa-envelope"></i>
-                            </div>
-                            <div class="contact-details">
-                                <span class="contact-label">Email</span>
-                                <span class="contact-value">jjsotomayorv08@gmail.com</span>
-                            </div>
-                        </a>
-
-                        <a href="https://wa.me/51996620014" target="_blank" class="contact-item">
-                            <div class="contact-icon">
-                                <i class="fab fa-whatsapp"></i>
-                            </div>
-                            <div class="contact-details">
-                                <span class="contact-label">WhatsApp</span>
-                                <span class="contact-value">+51 996 620 014</span>
-                            </div>
-                        </a>
-
-                        <a href="https://www.linkedin.com/in/jorge-joel-sotomayor-villasante/" target="_blank"
-                            class="contact-item">
-                            <div class="contact-icon">
-                                <i class="fab fa-linkedin-in"></i>
-                            </div>
-                            <div class="contact-details">
-                                <span class="contact-label">LinkedIn</span>
-                                <span class="contact-value">jorge-joel-sotomayor-villasante</span>
-                            </div>
-                        </a>
-
-                        <div class="contact-item">
-                            <div class="contact-icon">
-                                <i class="fas fa-map-marker-alt"></i>
-                            </div>
-                            <div class="contact-details">
-                                <span class="contact-label">Ubicación</span>
-                                <span class="contact-value">Arequipa, Perú</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="contact-form-wrapper" data-aos="fade-left">
-                    <form class="contact-form" id="contact-form">
-                        <div class="form-group">
-                            <input type="text" id="name" name="name" required>
-                            <label for="name">Tu Nombre</label>
-                            <span class="form-line"></span>
-                        </div>
-                        <div class="form-group">
-                            <input type="email" id="email" name="email" required>
-                            <label for="email">Tu Email</label>
-                            <span class="form-line"></span>
-                        </div>
-                        <div class="form-group">
-                            <input type="text" id="subject" name="subject" required>
-                            <label for="subject">Asunto</label>
-                            <span class="form-line"></span>
-                        </div>
-                        <div class="form-group">
-                            <textarea id="message" name="message" rows="4" required></textarea>
-                            <label for="message">Mensaje</label>
-                            <span class="form-line"></span>
-                        </div>
-                        <button type="submit" class="btn btn-primary btn-submit">
-                            <span>Enviar Mensaje</span>
-                            <i class="fas fa-paper-plane"></i>
-                        </button>
-                    </form>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-logo">
-                    <span class="logo-text">JS</span>
-                    <p>Jorge Sotomayor</p>
-                </div>
-                <div class="footer-socials">
-                    <a href="https://www.linkedin.com/in/jorge-joel-sotomayor-villasante/" target="_blank"
-                        aria-label="LinkedIn">
-                        <i class="fab fa-linkedin-in"></i>
-                    </a>
-                    <a href="mailto:jjsotomayorv08@gmail.com" aria-label="Email">
-                        <i class="fas fa-envelope"></i>
-                    </a>
-                    <a href="https://wa.me/51996620014" target="_blank" aria-label="WhatsApp">
-                        <i class="fab fa-whatsapp"></i>
-                    </a>
-                    <a href="https://github.com" target="_blank" aria-label="GitHub">
-                        <i class="fab fa-github"></i>
-                    </a>
-                </div>
-                <p class="footer-copyright">
-                    © 2025 Jorge Sotomayor. Todos los derechos reservados.
-                </p>
-            </div>
-        </div>
-    </footer>
-
-    <!-- Back to Top Button -->
-    <a href="#home" class="back-to-top" id="back-to-top">
-        <i class="fas fa-arrow-up"></i>
+    <a class="placa placa--chica" href="https://wa.me/51996620014?text=Hola%20Jorge%2C%20vi%20tu%20portafolio" target="_blank" rel="noopener">
+      <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1.2-1.4-2-1-1 .8c-1-.4-1.8-1.2-2.2-2.2l.8-1-1-2z"/></svg>
+      <span>WhatsApp</span>
     </a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu-movil">
+      <span class="sr">Abrir menú</span><span class="menu-btn__barras" aria-hidden="true"></span>
+    </button>
+  </header>
 
-    <!-- Image Lightbox -->
-    <div class="image-lightbox" id="image-lightbox">
-        <button class="lightbox-close" id="lightbox-close">
-            <i class="fas fa-times"></i>
-        </button>
-        <img src="" alt="Project Image" id="lightbox-image">
-    </div>
+  <div class="menu-movil" id="menu-movil" hidden>
+    <ul>
+      <li><a href="#campo">Qué hago</a></li>
+      <li><a href="#perfil">Habilidades</a></li>
+      <li><a href="#trayectoria">Trayectoria</a></li>
+      <li><a href="#placas">Certificados</a></li>
+      <li><a href="#estudio">Estudio</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </div>
 
-    <!-- Scripts -->
-    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script src="js/main.js"></script>
+  <main id="contenido">
+    <!-- PORTADA -->
+    <section class="portada" id="inicio" aria-labelledby="titulo-portada">
+      <div class="portada__fondo" aria-hidden="true">
+        <picture>
+          <source media="(max-width: 760px)" srcset="assets/img/tajo-nocturno-movil.webp">
+          <img src="assets/img/tajo-nocturno.webp" alt="" width="1536" height="1024" fetchpriority="high">
+        </picture>
+      </div>
+      <canvas class="portada__ruta" id="lienzo-ruta" aria-hidden="true"></canvas>
+
+      <div class="portada__contenido">
+        <figure class="portada__foto">
+          <img src="assets/img/jorge-recorte.webp" alt="Retrato de Jorge Sotomayor con saco azul, camisa blanca y lentes" width="1000" height="980" fetchpriority="high">
+        </figure>
+        <div class="portada__texto">
+        <h1 id="titulo-portada"><span class="linea"><span>Jorge</span></span><span class="linea"><span><em>Sotomayor</em></span></span></h1>
+        <p class="portada__rol">Seguridad, medio ambiente y tecnología para las <em>rutas de la gran minería</em>.</p>
+        <p class="portada__plus">Integro seguridad, medio ambiente y datos: llevo el SSOMAC de la ruta a tableros de Power BI y reportes con IA, para ver las desviaciones antes de que sean incidentes.</p>
+        <div class="portada__acciones">
+          <a class="placa placa--naranja" href="https://wa.me/51996620014?text=Hola%20Jorge%2C%20vi%20tu%20portafolio" target="_blank" rel="noopener">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1.2-1.4-2-1-1 .8c-1-.4-1.8-1.2-2.2-2.2l.8-1-1-2z"/></svg>
+            <span>Escríbeme por WhatsApp</span>
+          </a>
+          <a class="placa placa--acero" href="assets/doc/Jorge_Sotomayor_CV_SSOMAC.pdf" download>
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11"/><path d="M7 10.5l5 5 5-5"/><path d="M5 20h14"/></svg>
+            <span>Descargar CV (PDF)</span>
+          </a>
+        </div>
+        <ul class="portada__dato portada__hechos"><li><strong>3</strong> operaciones mineras</li><li><strong>47</strong> certificados</li><li><strong>150</strong> personas capacitadas</li></ul>
+      </div>
+      </div>
+
+      <a class="portada__seguir" href="#campo">
+        <span>Iniciar ruta</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14"/><path d="M6 13l6 6 6-6"/></svg>
+      </a>
+    </section>
+
+    <!-- CAMPO -->
+    <section class="faena" id="campo" aria-labelledby="titulo-campo">
+      <figure class="faena__fondo" aria-hidden="true">
+        <img src="assets/img/convoy-atardecer.webp" alt="" width="2172" height="724" loading="lazy">
+      </figure>
+      <div class="faena__cabeza">
+        <p class="faena__donde">SERVOSA Cargo · transporte de concentrado</p>
+        <h2 class="titulo" id="titulo-campo">Lo que hago <em>en la operación</em></h2>
+      </div>
+      <p class="faena__relato" id="relato">Integro la <b>seguridad</b> con los <b>datos</b>. Convierto inspecciones, charlas e indicadores de <b>tres operaciones mineras</b> en tableros de <b>Power BI</b> y reportes automatizados con <b>Python e IA</b>. Así el riesgo se ve antes de que sea incidente.</p>
+      <ul class="faena__fotos">
+        <li><figure class="foto"><span class="marco"><img src="assets/fotos/simulacro.webp" alt="Equipo de SERVOSA con chalecos verdes frente a dos camiones durante un simulacro" width="1280" height="960" loading="lazy"></span><figcaption>Simulacros</figcaption></figure></li>
+        <li><figure class="foto"><span class="marco"><img src="assets/fotos/charla-aula.webp" alt="Jorge dando una charla de seguridad a conductores en sala de capacitación" width="986" height="903" loading="lazy"></span><figcaption>Charlas</figcaption></figure></li>
+        <li><figure class="foto"><span class="marco"><img src="assets/fotos/charla-campo.webp" alt="Charla de seguridad con conductores al ingreso de las oficinas" width="1280" height="960" loading="lazy"></span><figcaption>En campo</figcaption></figure></li>
+        <li><figure class="foto"><span class="marco"><img src="assets/fotos/equipo.webp" alt="Grupo de trabajadores con chalecos naranjas al cierre de una capacitación" width="1280" height="591" loading="lazy"></span><figcaption>Capacitación</figcaption></figure></li>
+        <li><figure class="foto"><span class="marco"><img src="assets/fotos/casco.webp" alt="Casco blanco con el apellido Sotomayor dentro de una camioneta en ruta" width="800" height="1066" loading="lazy"></span><figcaption>En ruta</figcaption></figure></li>
+      </ul>
+      <ul class="faena__cifras">
+        <li><strong data-cuenta="3">3</strong><span>operaciones mineras a las que doy seguimiento SSOMAC</span></li>
+        <li><strong data-cuenta="15">15</strong><span>cursos de prevención de riesgos aprobados</span></li>
+        <li><strong data-cuenta="47">47</strong><span>certificados que respaldan lo que hago</span></li>
+      </ul>
+    </section>
+
+    <!-- PERFIL: cisterna 3D -->
+    <section class="perfil" id="perfil" aria-labelledby="titulo-perfil">
+      <div class="perfil__fijo">
+        <div class="gigantes" aria-hidden="true"><span data-g="0">Seguridad</span><span data-g="1">Ambiente</span><span data-g="2">Datos + IA</span></div>
+        <canvas class="perfil__cisterna" id="lienzo-cisterna" aria-hidden="true"></canvas>
+        <div class="perfil__texto"><div class="perfil__columna">
+          <h2 class="titulo" id="titulo-perfil">Lo que <em>sé hacer</em></h2>
+        </div></div>
+        <ol class="cargas">
+          <li class="carga" data-carga="0">
+            <h3><span aria-hidden="true">01</span>Seguridad y salud en el trabajo</h3>
+            <div class="banda banda--alto"><p>Lo principal</p><ul class="voces voces--alto"><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.2 8-8 9-4.8-1-8-4.5-8-9V6zM9 12l2 2 4-4"/></svg>Controles críticos</li><li>IPERC</li><li>Inspecciones</li><li>Auditorías</li></ul></div>
+            <div class="banda banda--bajo"><p>Y además</p><ul class="voces voces--bajo"><li>Trabajos de alto riesgo</li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 21L10 3M17 21L14 3M12 5v3M12 11v3M12 17v3"/></svg>Seguridad vial</li><li>Respuesta a emergencias</li><li>Simulacros</li><li>Alcotest</li><li>Charlas de 5 minutos</li><li>Ley 29783</li></ul></div>
+          </li>
+          <li class="carga" data-carga="1">
+            <h3><span aria-hidden="true">02</span>Medio ambiente y calidad</h3>
+            <div class="banda banda--alto"><p>Lo principal</p><ul class="voces voces--alto"><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19c0-9 6-14 15-14 0 9-5 15-14 15M5 19c3-5 6-8 11-10"/></svg>Plan de Manejo Ambiental</li><li>Residuos sólidos</li><li>ISO 14001 · 45001 · 9001</li></ul></div>
+            <div class="banda banda--bajo"><p>Y además</p><ul class="voces voces--bajo"><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM15 3v4h4M9 12h7M9 16h7"/></svg>Informe ambiental mensual</li><li>Indicadores ambientales</li><li>Inspecciones ambientales</li><li>Control documentario</li><li>Trazabilidad</li></ul></div>
+          </li>
+          <li class="carga" data-carga="2">
+            <h3><span aria-hidden="true">03</span>Power BI, datos e IA integrados a la seguridad</h3>
+            <div class="banda banda--alto"><p>Lo principal</p><ul class="voces voces--alto"><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="12" width="4" height="9" rx="1.5" fill="#F2C811" stroke="none"/><rect x="10" y="7" width="4" height="14" rx="1.5" fill="#F2C811" stroke="none" opacity=".8"/><rect x="16" y="3" width="4" height="18" rx="1.5" fill="#F2C811" stroke="none" opacity=".6"/></svg>Power BI</li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8zM19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z" fill="currentColor" stroke="none"/></svg>IA generativa</li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16"/></svg>Python</li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v12c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12c0 1.7 3.1 3 7 3s7-1.3 7-3"/></svg>SQL</li></ul></div>
+            <div class="banda banda--bajo"><p>Y además</p><ul class="voces voces--bajo"><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" style="color:#3DDC84"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M3 15h18M9 4v16"/></svg>Excel avanzado</li><li>Macros</li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>Apps Script</li><li>Automatización de reportes</li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20h18M6 16v-5M11 16V6M16 16v-8"/></svg>Dashboards</li><li>KPIs</li><li>SAP S/4HANA</li></ul></div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- TRAYECTORIA -->
+    <section class="trayectoria" id="trayectoria" aria-labelledby="titulo-trayectoria">
+      <div class="ruta">
+        <div class="ruta__cabeza">
+          <h2 class="titulo" id="titulo-trayectoria">Lo que <em>ya hice</em></h2>
+          <p>De lo más reciente a lo primero.</p>
+        </div>
+        <ol class="ruta__pista">
+          <li class="tramo tramo--num">
+            <p class="tramo__dato"><strong>3</strong><span>operaciones mineras con mi seguimiento SSOMAC</span></p>
+            <figure class="tramo__img tramo__img--foto foto"><img src="assets/fotos/simulacro.webp" alt="Equipo de SERVOSA frente a dos camiones durante un simulacro" loading="lazy"></figure>
+            <div class="tramo__texto">
+              <p class="tramo__fecha">Jul 2026 – hoy</p>
+              <h3>Trainee SSOMAC</h3>
+              <p class="tramo__org">SERVOSA Cargo · Antapaccay, Constancia, Molycop</p>
+              <ul class="tramo__logros"><li>Integro los datos SSOMAC de tres operaciones en Power BI para ver tendencias y desviaciones.</li><li>Automatizo indicadores y reportes con Python e IA, y entrego al cliente minero el Programa SSOMAC y los informes ambientales de cada mes.</li></ul>
+            </div>
+          </li>
+          <li class="tramo tramo--palabra">
+            <p class="tramo__dato"><strong>Controles</strong><span>críticos verificados en ruta</span></p>
+            <figure class="tramo__img tramo__img--foto foto"><img src="assets/fotos/charla-campo.webp" alt="Charla de seguridad con conductores en la base de operaciones" loading="lazy"></figure>
+            <div class="tramo__texto">
+              <p class="tramo__fecha">Jun – Jul 2026</p>
+              <h3>Practicante de Controles Críticos</h3>
+              <p class="tramo__org">SERVOSA Cargo</p>
+              <ul class="tramo__logros"><li>Verifiqué en campo la implementación de controles críticos en el transporte minero.</li><li>Revisé matrices y evidencias de cumplimiento.</li></ul>
+            </div>
+          </li>
+          <li class="tramo tramo--num">
+            <p class="tramo__dato"><strong>300</strong><span>horas: un ERP y una web oficial en producción</span></p>
+            <figure class="tramo__img tramo__img--foto foto"><img src="assets/proyectos/dlorean.webp" alt="Web de Industrias D'Lorean que desarrollé" loading="lazy"></figure>
+            <div class="tramo__texto">
+              <p class="tramo__fecha">Ene – Abr 2026</p>
+              <h3>Marketing, Ventas y Transformación Digital</h3>
+              <p class="tramo__org">Industrias D'Lorean S.A.C. · prácticas</p>
+              <ul class="tramo__logros"><li>Diseñé e implementé un ERP en Google Apps Script para ventas e inventarios.</li><li>Desarrollé, publiqué e indexé en Google la web oficial de la empresa.</li></ul>
+            </div>
+          </li>
+          <li class="tramo tramo--num">
+            <p class="tramo__dato"><strong>150</strong><span>estudiantes capacitados en el proyecto que dirigí</span></p>
+            <figure class="tramo__img tramo__img--papel"><img src="assets/certificados/proyectos-21.webp" alt="Certificado de director del proyecto Rumbo al CAPM" loading="lazy"></figure>
+            <div class="tramo__texto">
+              <p class="tramo__fecha">2024 – hoy</p>
+              <h3>Subdirector de Finanzas y Logística</h3>
+              <p class="tramo__org">CEDIPRO INGENIA UNSA · Dirección de Proyectos</p>
+              <ul class="tramo__logros"><li>Dirigí «Rumbo al CAPM»: 36 horas de formación con el PMBOK® 7.ª edición.</li><li>Optimicé la asignación de recursos en un 20 % como analista financiero.</li></ul>
+            </div>
+          </li>
+          <li class="tramo tramo--num">
+            <p class="tramo__dato"><strong>180</strong><span>horas de voluntariado en tecnología y producto</span></p>
+            <figure class="tramo__img tramo__img--papel"><img src="assets/fotos/isc.webp" alt="Afiche del Kickoff ISC 2026 con la foto del equipo" loading="lazy"></figure>
+            <div class="tramo__texto">
+              <p class="tramo__fecha">Ene 2025 – Mar 2026</p>
+              <h3>Central Team · Product &amp; Technology</h3>
+              <p class="tramo__org">Impact Startup Competition (ISC LATAM)</p>
+              <ul class="tramo__logros"><li>Desarrollé y optimicé en WordPress la web principal de la organización.</li><li>Coordiné con Tecnología, Diseño y Operaciones para integrar nuevas funciones.</li></ul>
+            </div>
+          </li>
+          <li class="tramo tramo--palabra">
+            <p class="tramo__dato"><strong>IA</strong><span>aplicada a la empleabilidad universitaria</span></p>
+            <figure class="tramo__img tramo__img--papel"><img src="assets/fotos/nxtep.webp" alt="Afiche de AI Career Boost con Jorge Sotomayor, organizado por NXTEP e Innova Ulima" loading="lazy"></figure>
+            <div class="tramo__texto">
+              <p class="tramo__fecha">Mar 2025 – hoy</p>
+              <h3>Área de Events</h3>
+              <p class="tramo__org">NXTEP Perú</p>
+              <ul class="tramo__logros"><li>Coorganicé AI Career Boost junto a Innova Ulima.</li><li>Coordiné la logística del evento con el equipo interno y los aliados.</li></ul>
+            </div>
+          </li>
+          <li class="tramo tramo--num">
+            <p class="tramo__dato"><strong>2026</strong><span>egreso de Ingeniería Industrial</span></p>
+            <figure class="tramo__img tramo__img--papel"><img src="assets/certificados/proyectos-41.webp" alt="Certificado de tallerista en IEEE WIE UNSA" loading="lazy"></figure>
+            <div class="tramo__texto">
+              <p class="tramo__fecha">2022 – 2026</p>
+              <h3>Ingeniería Industrial</h3>
+              <p class="tramo__org">Universidad Nacional de San Agustín de Arequipa</p>
+              <ul class="tramo__logros"><li>Egresé en el quinto superior.</li><li>Dicté el taller «Gestión efectiva de presupuestos y operaciones en eventos» en IEEE WIE UNSA.</li></ul>
+            </div>
+          </li>
+        </ol>
+        <div class="ruta__via" aria-hidden="true"><span class="ruta__luz" id="ruta-luz"></span><span class="ruta__faro" id="ruta-faro"></span></div>
+      </div>
+    </section>
+
+    <!-- CERTIFICACIONES -->
+    <section class="placas" id="placas" aria-labelledby="titulo-placas">
+      <div class="placas__cabeza">
+        <h2 class="titulo" id="titulo-placas"><span class="placas__total">47</span> certificados que <em>lo respaldan</em></h2>
+        <p>Documentos reales. Elige un tema para resaltarlo y toca cualquiera para verlo completo.</p>
+      </div>
+      <div class="muro" id="muro">
+        <ul class="muro__filtros">
+          <li><button type="button" class="activo" data-filtro=""><strong>47</strong><span>Todos</span></button></li>
+          <li><button type="button" data-filtro="seguridad"><strong>15</strong><span>Seguridad y prevención</span></button></li>
+          <li><button type="button" data-filtro="datos"><strong>12</strong><span>Datos y tecnología</span></button></li>
+          <li><button type="button" data-filtro="proyectos"><strong>20</strong><span>Proyectos y liderazgo</span></button></li>
+        </ul>
+        <div class="muro__escena"><div class="muro__plano">
+          <ul class="muro__fila">
+            <li class="diploma" data-grupo="seguridad"><a href="assets/certificados/seguridad-03.webp" data-titulo="Marco normativo SST · ISO 45001" data-origen="Rímac Seguros"><img src="assets/certificados/seguridad-03-m.webp" alt="Certificado: Marco normativo SST · ISO 45001, Rímac Seguros" width="460" height="326" loading="lazy"><span><strong>Marco normativo SST · ISO 45001</strong>Rímac Seguros</span></a></li>
+            <li class="diploma" data-grupo="seguridad"><a href="assets/certificados/seguridad-07.webp" data-titulo="Seguridad basada en el comportamiento" data-origen="Rímac Seguros"><img src="assets/certificados/seguridad-07-m.webp" alt="Certificado: Seguridad basada en el comportamiento, Rímac Seguros" width="460" height="326" loading="lazy"><span><strong>Seguridad basada en el comportamiento</strong>Rímac Seguros</span></a></li>
+            <li class="diploma" data-grupo="seguridad"><a href="assets/certificados/seguridad-14.webp" data-titulo="Salud mental en el trabajo" data-origen="Rímac Seguros"><img src="assets/certificados/seguridad-14-m.webp" alt="Certificado: Salud mental en el trabajo, Rímac Seguros" width="460" height="326" loading="lazy"><span><strong>Salud mental en el trabajo</strong>Rímac Seguros</span></a></li>
+            <li class="diploma" data-grupo="datos"><a href="assets/certificados/datos-31.webp" data-titulo="Programación con Python" data-origen="Datux"><img src="assets/certificados/datos-31-m.webp" alt="Certificado: Programación con Python, Datux" width="460" height="325" loading="lazy"><span><strong>Programación con Python</strong>Datux</span></a></li>
+            <li class="diploma" data-grupo="datos"><a href="assets/certificados/datos-51.webp" data-titulo="Gestión de procesos" data-origen="WE Educación Ejecutiva"><img src="assets/certificados/datos-51-m.webp" alt="Certificado: Gestión de procesos, WE Educación Ejecutiva" width="326" height="460" loading="lazy"><span><strong>Gestión de procesos</strong>WE Educación Ejecutiva</span></a></li>
+            <li class="diploma" data-grupo="proyectos"><a href="assets/certificados/proyectos-40.webp" data-titulo="Director de proyecto · reconocimiento" data-origen="CEDIPRO Ingenia UNSA"><img src="assets/certificados/proyectos-40-m.webp" alt="Certificado: Director de proyecto · reconocimiento, CEDIPRO Ingenia UNSA" width="460" height="325" loading="lazy"><span><strong>Director de proyecto · reconocimiento</strong>CEDIPRO Ingenia UNSA</span></a></li>
+            <li class="diploma" data-grupo="proyectos"><a href="assets/certificados/proyectos-24.webp" data-titulo="Congreso CONIMERA" data-origen="CIP Arequipa"><img src="assets/certificados/proyectos-24-m.webp" alt="Certificado: Congreso CONIMERA, CIP Arequipa" width="460" height="325" loading="lazy"><span><strong>Congreso CONIMERA</strong>CIP Arequipa</span></a></li>
+            <li class="diploma" data-grupo="seguridad"><a href="assets/certificados/seguridad-08.webp" data-titulo="Innovación en gestión de riesgos" data-origen="Rímac Seguros"><img src="assets/certificados/seguridad-08-m.webp" alt="Certificado: Innovación en gestión de riesgos, Rímac Seguros" width="460" height="326" loading="lazy"><span><strong>Innovación en gestión de riesgos</strong>Rímac Seguros</span></a></li>
+            <li class="diploma" data-grupo="proyectos"><a href="assets/certificados/proyectos-27.webp" data-titulo="Leader Training" data-origen="PMI Lima Student Club"><img src="assets/certificados/proyectos-27-m.webp" alt="Certificado: Leader Training, PMI Lima Student Club" width="460" height="325" loading="lazy"><span><strong>Leader Training</strong>PMI Lima Student Club</span></a></li>
+            <li class="diploma" data-grupo="proyectos"><a href="assets/certificados/proyectos-37.webp" data-titulo="Comprobantes de pago electrónicos" data-origen="Gobierno Regional de Arequipa"><img src="assets/certificados/proyectos-37-m.webp" alt="Certificado: Comprobantes de pago electrónicos, Gobierno Regional de Arequipa" width="460" height="325" loading="lazy"><span><strong>Comprobantes de pago electrónicos</strong>Gobierno Regional de Arequipa</span></a></li>
+          </ul>
+          <ul class="muro__fila">
+            <li class="diploma" data-grupo="seguridad"><a href="assets/certificados/seguridad-04.webp" data-titulo="Seguridad vial · ISO 39001" data-origen="Rímac Seguros"><img src="assets/certificados/seguridad-04-m.webp" alt="Certificado: Seguridad vial · ISO 39001, Rímac Seguros" width="460" height="326" loading="lazy"><span><strong>Seguridad vial · ISO 39001</strong>Rímac Seguros</span></a></li>
+            <li class="diploma" data-grupo="seguridad"><a href="assets/certificados/seguridad-10.webp" data-titulo="Seguridad eléctrica industrial" data-origen="Rímac Seguros"><img src="assets/certificados/seguridad-10-m.webp" alt="Certificado: Seguridad eléctrica industrial, Rímac Seguros" width="460" height="326" loading="lazy"><span><strong>Seguridad eléctrica industrial</strong>Rímac Seguros</span></a></li>
+            <li class="diploma" data-grupo="seguridad"><a href="assets/certificados/seguridad-16.webp" data-titulo="Agentes físicos" data-origen="Rímac Seguros"><img src="assets/certificados/seguridad-16-m.webp" alt="Certificado: Agentes físicos, Rímac Seguros" width="460" height="326" loading="lazy"><span><strong>Agentes físicos</strong>Rímac Seguros</span></a></li>
+            <li class="diploma" data-grupo="datos"><a href="assets/certificados/datos-48.webp" data-titulo="SQL Server Básico" data-origen="WE Educación Ejecutiva"><img src="assets/certificados/datos-48-m.webp" alt="Certificado: SQL Server Básico, WE Educación Ejecutiva" width="326" height="460" loading="lazy"><span><strong>SQL Server Básico</strong>WE Educación Ejecutiva</span></a></li>
+            <li class="diploma" data-grupo="datos"><a href="assets/certificados/datos-32.webp" data-titulo="Bootcamp SAP S/4HANA" data-origen="Summa Center"><img src="assets/certificados/datos-32-m.webp" alt="Certificado: Bootcamp SAP S/4HANA, Summa Center" width="460" height="325" loading="lazy"><span><strong>Bootcamp SAP S/4HANA</strong>Summa Center</span></a></li>
+            <li class="diploma" data-grupo="proyectos"><a href="assets/certificados/proyectos-28.webp" data-titulo="Gestión de proyectos · enfoque PMI" data-origen="UNI"><img src="assets/certificados/proyectos-28-m.webp" alt="Certificado: Gestión de proyectos · enfoque PMI, UNI" width="460" height="325" loading="lazy"><span><strong>Gestión de proyectos · enfoque PMI</strong>UNI</span></a></li>
+            <li class="diploma" data-grupo="proyectos"><a href="assets/certificados/proyectos-22.webp" data-titulo="Experiencias profesionales en Ing. Industrial" data-origen="UNSA"><img src="assets/certificados/proyectos-22-m.webp" alt="Certificado: Experiencias profesionales en Ing. Industrial, UNSA" width="460" height="325" loading="lazy"><span><strong>Experiencias profesionales en Ing. Industrial</strong>UNSA</span></a></li>
+            <li class="diploma" data-grupo="proyectos"><a href="assets/certificados/proyectos-21.webp" data-titulo="Director del proyecto «Rumbo al CAPM»" data-origen="CEDIPRO Ingenia UNSA"><img src="assets/certificados/proyectos-21-m.webp" alt="Certificado: Director del proyecto «Rumbo al CAPM», CEDIPRO Ingenia UNSA" width="460" height="325" loading="lazy"><span><strong>Director del proyecto «Rumbo al CAPM»</strong>CEDIPRO Ingenia UNSA</span></a></li>
+            <li class="diploma" data-grupo="proyectos"><a href="assets/certificados/proyectos-49.webp" data-titulo="Leader Project" data-origen="CEDIPRO Ingenia UNSA"><img src="assets/certificados/proyectos-49-m.webp" alt="Certificado: Leader Project, CEDIPRO Ingenia UNSA" width="460" height="340" loading="lazy"><span><strong>Leader Project</strong>CEDIPRO Ingenia UNSA</span></a></li>
+            <li class="diploma" data-grupo="datos"><a href="assets/certificados/datos-44.webp" data-titulo="Data-Driven Leader" data-origen="Klustomer"><img src="assets/certificados/datos-44-m.webp" alt="Certificado: Data-Driven Leader, Klustomer" width="460" height="322" loading="lazy"><span><strong>Data-Driven Leader</strong>Klustomer</span></a></li>
+          </ul>
+          <ul class="muro__fila">
+            <li class="diploma" data-grupo="seguridad"><a href="assets/certificados/seguridad-09.webp" data-titulo="Continuidad de negocio · ISO 22301" data-origen="Rímac Seguros"><img src="assets/certificados/seguridad-09-m.webp" alt="Certificado: Continuidad de negocio · ISO 22301, Rímac Seguros" width="460" height="326" loading="lazy"><span><strong>Continuidad de negocio · ISO 22301</strong>Rímac Seguros</span></a></li>
+            <li class="diploma" data-grupo="seguridad"><a href="assets/certificados/seguridad-11.webp" data-titulo="Sistemas contra incendio" data-origen="Rímac Seguros"><img src="assets/certificados/seguridad-11-m.webp" alt="Certificado: Sistemas contra incendio, Rímac Seguros" width="460" height="326" loading="lazy"><span><strong>Sistemas contra incendio</strong>Rímac Seguros</span></a></li>
+            <li class="diploma" data-grupo="datos"><a href="assets/certificados/datos-54.webp" data-titulo="Power BI Intermedio + IA" data-origen="UNI"><img src="assets/certificados/datos-54-m.webp" alt="Certificado: Power BI Intermedio + IA, UNI" width="460" height="325" loading="lazy"><span><strong>Power BI Intermedio + IA</strong>UNI</span></a></li>
+            <li class="diploma" data-grupo="datos"><a href="assets/certificados/datos-36.webp" data-titulo="Microsoft Excel hasta avanzado" data-origen="Datux"><img src="assets/certificados/datos-36-m.webp" alt="Certificado: Microsoft Excel hasta avanzado, Datux" width="460" height="325" loading="lazy"><span><strong>Microsoft Excel hasta avanzado</strong>Datux</span></a></li>
+            <li class="diploma" data-grupo="datos"><a href="assets/certificados/datos-26.webp" data-titulo="Bootcamp SAP y empleabilidad" data-origen="Summa Center"><img src="assets/certificados/datos-26-m.webp" alt="Certificado: Bootcamp SAP y empleabilidad, Summa Center" width="460" height="325" loading="lazy"><span><strong>Bootcamp SAP y empleabilidad</strong>Summa Center</span></a></li>
+            <li class="diploma" data-grupo="proyectos"><a href="assets/certificados/proyectos-41.webp" data-titulo="Tallerista · Talent &amp; Skills Week" data-origen="IEEE WIE UNSA"><img src="assets/certificados/proyectos-41-m.webp" alt="Certificado: Tallerista · Talent &amp; Skills Week, IEEE WIE UNSA" width="460" height="325" loading="lazy"><span><strong>Tallerista · Talent &amp; Skills Week</strong>IEEE WIE UNSA</span></a></li>
+            <li class="diploma" data-grupo="proyectos"><a href="assets/certificados/proyectos-33.webp" data-titulo="MYPES y contrataciones con el Estado" data-origen="Gobierno Regional de Arequipa"><img src="assets/certificados/proyectos-33-m.webp" alt="Certificado: MYPES y contrataciones con el Estado, Gobierno Regional de Arequipa" width="460" height="325" loading="lazy"><span><strong>MYPES y contrataciones con el Estado</strong>Gobierno Regional de Arequipa</span></a></li>
+            <li class="diploma" data-grupo="proyectos"><a href="assets/certificados/proyectos-39.webp" data-titulo="Miembro voluntario destacado" data-origen="CEDIPRO Ingenia UNSA"><img src="assets/certificados/proyectos-39-m.webp" alt="Certificado: Miembro voluntario destacado, CEDIPRO Ingenia UNSA" width="460" height="325" loading="lazy"><span><strong>Miembro voluntario destacado</strong>CEDIPRO Ingenia UNSA</span></a></li>
+            <li class="diploma" data-grupo="proyectos"><a href="assets/certificados/proyectos-38.webp" data-titulo="Congreso estudiantil de Ing. Industrial" data-origen="UNSA"><img src="assets/certificados/proyectos-38-m.webp" alt="Certificado: Congreso estudiantil de Ing. Industrial, UNSA" width="460" height="325" loading="lazy"><span><strong>Congreso estudiantil de Ing. Industrial</strong>UNSA</span></a></li>
+          </ul>
+          <ul class="muro__fila">
+            <li class="diploma" data-grupo="seguridad"><a href="assets/certificados/seguridad-05.webp" data-titulo="Trabajos de alto riesgo" data-origen="Rímac Seguros"><img src="assets/certificados/seguridad-05-m.webp" alt="Certificado: Trabajos de alto riesgo, Rímac Seguros" width="460" height="326" loading="lazy"><span><strong>Trabajos de alto riesgo</strong>Rímac Seguros</span></a></li>
+            <li class="diploma" data-grupo="seguridad"><a href="assets/certificados/seguridad-12.webp" data-titulo="Cultura de SST" data-origen="Rímac Seguros"><img src="assets/certificados/seguridad-12-m.webp" alt="Certificado: Cultura de SST, Rímac Seguros" width="460" height="326" loading="lazy"><span><strong>Cultura de SST</strong>Rímac Seguros</span></a></li>
+            <li class="diploma" data-grupo="datos"><a href="assets/certificados/datos-30.webp" data-titulo="Power BI Intermedio" data-origen="UNSA"><img src="assets/certificados/datos-30-m.webp" alt="Certificado: Power BI Intermedio, UNSA" width="460" height="325" loading="lazy"><span><strong>Power BI Intermedio</strong>UNSA</span></a></li>
+            <li class="diploma" data-grupo="datos"><a href="assets/certificados/datos-45.webp" data-titulo="SAP S/4HANA FI · Key User" data-origen="WE Educación Ejecutiva"><img src="assets/certificados/datos-45-m.webp" alt="Certificado: SAP S/4HANA FI · Key User, WE Educación Ejecutiva" width="326" height="460" loading="lazy"><span><strong>SAP S/4HANA FI · Key User</strong>WE Educación Ejecutiva</span></a></li>
+            <li class="diploma" data-grupo="seguridad"><a href="assets/certificados/seguridad-17.webp" data-titulo="Riesgos naturales: FEN y sismos" data-origen="Rímac Seguros"><img src="assets/certificados/seguridad-17-m.webp" alt="Certificado: Riesgos naturales: FEN y sismos, Rímac Seguros" width="460" height="326" loading="lazy"><span><strong>Riesgos naturales: FEN y sismos</strong>Rímac Seguros</span></a></li>
+            <li class="diploma" data-grupo="proyectos"><a href="assets/certificados/proyectos-43.webp" data-titulo="Voluntario · Perú Proyectando" data-origen="Perú Proyectando 2025"><img src="assets/certificados/proyectos-43-m.webp" alt="Certificado: Voluntario · Perú Proyectando, Perú Proyectando 2025" width="460" height="333" loading="lazy"><span><strong>Voluntario · Perú Proyectando</strong>Perú Proyectando 2025</span></a></li>
+            <li class="diploma" data-grupo="proyectos"><a href="assets/certificados/proyectos-35.webp" data-titulo="Programa Tu Empresa" data-origen="Gobierno Regional de Arequipa"><img src="assets/certificados/proyectos-35-m.webp" alt="Certificado: Programa Tu Empresa, Gobierno Regional de Arequipa" width="460" height="325" loading="lazy"><span><strong>Programa Tu Empresa</strong>Gobierno Regional de Arequipa</span></a></li>
+            <li class="diploma" data-grupo="proyectos"><a href="assets/certificados/proyectos-53.webp" data-titulo="Central Team · 180 horas" data-origen="Impact Startup Competition"><img src="assets/certificados/proyectos-53-m.webp" alt="Certificado: Central Team · 180 horas, Impact Startup Competition" width="460" height="325" loading="lazy"><span><strong>Central Team · 180 horas</strong>Impact Startup Competition</span></a></li>
+            <li class="diploma" data-grupo="proyectos"><a href="assets/certificados/proyectos-50.webp" data-titulo="Congreso Supply Chain Tech" data-origen="UNSA"><img src="assets/certificados/proyectos-50-m.webp" alt="Certificado: Congreso Supply Chain Tech, UNSA" width="460" height="340" loading="lazy"><span><strong>Congreso Supply Chain Tech</strong>UNSA</span></a></li>
+          </ul>
+          <ul class="muro__fila">
+            <li class="diploma" data-grupo="seguridad"><a href="assets/certificados/seguridad-06.webp" data-titulo="Plan de respuesta a emergencias" data-origen="Rímac Seguros"><img src="assets/certificados/seguridad-06-m.webp" alt="Certificado: Plan de respuesta a emergencias, Rímac Seguros" width="460" height="326" loading="lazy"><span><strong>Plan de respuesta a emergencias</strong>Rímac Seguros</span></a></li>
+            <li class="diploma" data-grupo="seguridad"><a href="assets/certificados/seguridad-13.webp" data-titulo="Riesgos psicosociales" data-origen="Rímac Seguros"><img src="assets/certificados/seguridad-13-m.webp" alt="Certificado: Riesgos psicosociales, Rímac Seguros" width="460" height="326" loading="lazy"><span><strong>Riesgos psicosociales</strong>Rímac Seguros</span></a></li>
+            <li class="diploma" data-grupo="datos"><a href="assets/certificados/datos-47.webp" data-titulo="Python Fundamentals" data-origen="WE Educación Ejecutiva"><img src="assets/certificados/datos-47-m.webp" alt="Certificado: Python Fundamentals, WE Educación Ejecutiva" width="326" height="460" loading="lazy"><span><strong>Python Fundamentals</strong>WE Educación Ejecutiva</span></a></li>
+            <li class="diploma" data-grupo="datos"><a href="assets/certificados/datos-46.webp" data-titulo="Contabilidad financiera con ERP" data-origen="WE Educación Ejecutiva"><img src="assets/certificados/datos-46-m.webp" alt="Certificado: Contabilidad financiera con ERP, WE Educación Ejecutiva" width="326" height="460" loading="lazy"><span><strong>Contabilidad financiera con ERP</strong>WE Educación Ejecutiva</span></a></li>
+            <li class="diploma" data-grupo="proyectos"><a href="assets/certificados/proyectos-dlorean.webp" data-titulo="Prácticas preprofesionales" data-origen="Industrias D'Lorean"><img src="assets/certificados/proyectos-dlorean-m.webp" alt="Certificado: Prácticas preprofesionales, Industrias D'Lorean" width="322" height="460" loading="lazy"><span><strong>Prácticas preprofesionales</strong>Industrias D'Lorean</span></a></li>
+            <li class="diploma" data-grupo="proyectos"><a href="assets/certificados/proyectos-23.webp" data-titulo="Bootcamp de habilidades blandas" data-origen="CEDIPRO Ingenia UNSA"><img src="assets/certificados/proyectos-23-m.webp" alt="Certificado: Bootcamp de habilidades blandas, CEDIPRO Ingenia UNSA" width="460" height="325" loading="lazy"><span><strong>Bootcamp de habilidades blandas</strong>CEDIPRO Ingenia UNSA</span></a></li>
+            <li class="diploma" data-grupo="seguridad"><a href="assets/certificados/seguridad-15.webp" data-titulo="Vigilancia médica ocupacional" data-origen="Rímac Seguros"><img src="assets/certificados/seguridad-15-m.webp" alt="Certificado: Vigilancia médica ocupacional, Rímac Seguros" width="460" height="326" loading="lazy"><span><strong>Vigilancia médica ocupacional</strong>Rímac Seguros</span></a></li>
+            <li class="diploma" data-grupo="proyectos"><a href="assets/certificados/proyectos-42.webp" data-titulo="5.ª Cumbre de Dirección de Proyectos" data-origen="Perú Proyectando 2025"><img src="assets/certificados/proyectos-42-m.webp" alt="Certificado: 5.ª Cumbre de Dirección de Proyectos, Perú Proyectando 2025" width="460" height="333" loading="lazy"><span><strong>5.ª Cumbre de Dirección de Proyectos</strong>Perú Proyectando 2025</span></a></li>
+            <li class="diploma" data-grupo="proyectos"><a href="assets/certificados/proyectos-34.webp" data-titulo="Registra tu marca" data-origen="Gobierno Regional de Arequipa"><img src="assets/certificados/proyectos-34-m.webp" alt="Certificado: Registra tu marca, Gobierno Regional de Arequipa" width="460" height="325" loading="lazy"><span><strong>Registra tu marca</strong>Gobierno Regional de Arequipa</span></a></li>
+          </ul>
+        </div></div>
+      </div>
+      <p class="placas__idiomas">Español nativo · Inglés básico-intermedio, en formación</p>
+    </section>
+    <!-- ESTUDIO CREATIVO -->
+    <section class="estudio" id="estudio" aria-labelledby="titulo-estudio">
+      <div class="estudio__cabeza">
+        <h2 class="titulo" id="titulo-estudio">También diseño <em>webs y videos</em> corporativos</h2>
+        <p>Esta web es una muestra: la hice yo, del diseño al código.</p>
+        <a class="placa placa--naranja" href="https://wa.me/51996620014?text=Hola%20Jorge%2C%20quiero%20cotizar%20una%20web%20o%20un%20video" target="_blank" rel="noopener">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1.2-1.4-2-1-1 .8c-1-.4-1.8-1.2-2.2-2.2l.8-1-1-2z"/></svg>
+          <span>Cotizar una web o un video</span>
+        </a>
+      </div>
+
+      <div class="vitrina">
+        <article class="obra">
+          <figure class="obra__pantalla foto"><span class="marco"><img src="assets/proyectos/aromas.webp" alt="Taza de café en 3D del recorrido de Aromas" loading="lazy"></span></figure>
+          <div class="obra__texto"><span class="obra__n" aria-hidden="true">01</span><h3>Aromas Cafetería</h3><p>Recorrido 3D con scroll, del grano a la taza. En preparación para su lanzamiento.</p></div>
+        </article>
+        <article class="obra">
+          <figure class="obra__pantalla foto"><span class="marco"><img src="assets/proyectos/dlorean.webp" alt="Inicio de la web de Industrias D'Lorean" loading="lazy"></span></figure>
+          <div class="obra__texto"><span class="obra__n" aria-hidden="true">02</span><h3>Industrias D'Lorean</h3><p>Web corporativa con catálogo y laboratorio.</p><a class="obra__enlace" href="https://industrias-dlorean.vercel.app/" target="_blank" rel="noopener">Ver la web <span aria-hidden="true">↗</span></a></div>
+        </article>
+        <article class="obra">
+          <figure class="obra__pantalla foto"><span class="marco"><img src="assets/proyectos/dashboard-ingenia-1.webp" alt="Dashboard de CEDIPRO INGENIA con indicadores" loading="lazy"></span></figure>
+          <div class="obra__texto"><span class="obra__n" aria-hidden="true">03</span><h3>Dashboard Ingenia</h3><p>Tablero de indicadores para CEDIPRO INGENIA UNSA.</p><a class="obra__enlace" href="https://dashboard-ingenia.vercel.app" target="_blank" rel="noopener">Ver la web <span aria-hidden="true">↗</span></a></div>
+        </article>
+        <div class="vitrina__duo">
+        <article class="obra obra--media">
+          <figure class="obra__pantalla foto"><span class="marco"><img src="assets/proyectos/whatsapp-1.webp" alt="Panel de la automatización de WhatsApp" loading="lazy"></span></figure>
+          <div class="obra__texto"><span class="obra__n" aria-hidden="true">04</span><h3>Automatización de WhatsApp</h3><p>Envíos programados y panel en tiempo real.</p></div>
+        </article>
+        <article class="obra obra--media">
+          <figure class="obra__pantalla foto"><span class="marco"><img src="assets/proyectos/hmi-scada-1.webp" alt="Pantalla de monitoreo HMI SCADA" loading="lazy"></span></figure>
+          <div class="obra__texto"><span class="obra__n" aria-hidden="true">05</span><h3>HMI SCADA</h3><p>Monitoreo con tendencias y alarmas por severidad.</p></div>
+        </article>
+        </div>
+        <ul class="oficios">
+          <li><strong aria-hidden="true">Video</strong><h3>Videos de seguridad</h3><p>Campañas, simulacros y comunicación interna con motion graphics. Muestras por WhatsApp, a pedido.</p></li>
+          <li><strong aria-hidden="true">ERP</strong><h3>ERP en Apps Script</h3><p>Ventas, inventarios y reportes para la gerencia de Industrias D'Lorean.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section class="destino" id="contacto" aria-labelledby="titulo-contacto">
+      <div class="destino__panel">
+        <h2 class="titulo" id="titulo-contacto">Seguridad que <em>se mide con datos</em></h2>
+        <p class="destino__texto">Trabajo en campo y convierto lo que veo en datos: registros ordenados, indicadores y alertas que ayudan a prevenir. Si quieres conocer más de lo que hice o de cómo lo hago, escríbeme.</p>
+        <ul class="destino__canales">
+          <li><a class="placa placa--naranja" href="https://wa.me/51996620014?text=Hola%20Jorge%2C%20vi%20tu%20portafolio" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1.2-1.4-2-1-1 .8c-1-.4-1.8-1.2-2.2-2.2l.8-1-1-2z"/></svg><span>WhatsApp · +51 996 620 014</span></a></li>
+          <li><a class="placa placa--acero" href="mailto:jjsotomayorv08@gmail.com"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="13" rx="1"/><path d="M4 7l8 6 8-6"/></svg><span>jjsotomayorv08@gmail.com</span></a></li>
+          <li><a class="placa placa--acero" href="https://www.linkedin.com/in/jorge-joel-sotomayor-villasante/" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="1"/><path d="M8 10v7"/><path d="M8 7v.01"/><path d="M12 17v-4a2 2 0 0 1 4 0v4"/><path d="M12 10v7"/></svg><span>LinkedIn</span></a></li>
+          <li><a class="placa placa--acero" href="assets/doc/Jorge_Sotomayor_CV_SSOMAC.pdf" download><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11"/><path d="M7 10.5l5 5 5-5"/><path d="M5 20h14"/></svg><span>Descargar CV (PDF)</span></a></li>
+        </ul>
+      </div>
+      <figure class="destino__foto">
+        <img src="assets/img/jorge.webp" alt="Retrato de Jorge Sotomayor con saco azul, camisa blanca y lentes" width="800" height="800" loading="lazy">
+      </figure>
+    </section>
+  </main>
+
+  <dialog class="visor" id="visor" aria-label="Certificado ampliado">
+    <figure id="visor-marco"><figcaption id="visor-pie"></figcaption></figure>
+    <button class="visor__btn visor__btn--ant" type="button" data-visor="-1" aria-label="Certificado anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <button class="visor__btn visor__btn--sig" type="button" data-visor="1" aria-label="Certificado siguiente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+    <button class="visor__btn visor__btn--cerrar" type="button" data-visor="0" aria-label="Cerrar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </dialog>
+
+  <footer class="pie">
+    <p>Jorge Joel Sotomayor Villasante · Arequipa, Perú · 2026</p>
+    <p>Diseño y código: hechos por mí.</p>
+    <p class="pie__creditos">Camión 3D adaptado en Blender a partir de <a href="https://sketchfab.com/3d-models/man-tgx-2010-v8-high-detail-semi-truck-34ce748d9a4b4de7b035cfe5cb97f5d1" rel="noopener">«MAN TGX 2010 V8»</a> de DevPoly3D y <a href="https://sketchfab.com/3d-models/gas-tanker-055c6431cdaa440f85e2ac588c4a5ea8" rel="noopener">«Gas Tanker»</a> de Unknown Canadian, con licencia <a href="http://creativecommons.org/licenses/by/4.0/" rel="noopener license">CC BY 4.0</a>.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+  <script src="js/main.js" defer></script>
+  <script type="module" src="js/escena.js"></script>
 </body>
-
 </html>

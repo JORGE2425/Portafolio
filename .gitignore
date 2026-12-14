@@ -1,6 +1,9 @@
-node_modules/
+*.bak
+.impeccable/
+PRODUCT.md
 .DS_Store
 Thumbs.db
 *.log
 .env
 .env.local
+node_modules/
