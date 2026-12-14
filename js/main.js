@@ -228,7 +228,7 @@
     /* --- Salida de la portada al bajar --- */
     gsap.timeline({ scrollTrigger: { trigger: '#campo', start: 'top bottom', end: 'top 15%', scrub: 0.6 } })
       .to('.portada__texto', { yPercent: -14, opacity: 0, ease: 'none' }, 0)
-      .to('.portada__foto', { yPercent: -22, opacity: 0, ease: 'none' }, 0)
+      .fromTo('.portada__foto img', { yPercent: 0, opacity: 1 }, { yPercent: -22, opacity: 0, ease: 'none', immediateRender: false }, 0)
       .to('.portada__fondo', { scale: 1.12, ease: 'none' }, 0)
       .to('.portada__seguir', { opacity: 0, ease: 'none', duration: 0.2 }, 0)
       .to(portada, { autoAlpha: 0, ease: 'none', duration: 0.45 }, 0.55);
@@ -272,7 +272,7 @@
       partir(r);
       gsap.fromTo(r.querySelectorAll('.pal'), { opacity: 0.14 }, { opacity: 1, ease: 'none', stagger: 0.5, scrollTrigger: { trigger: r, start: 'top 78%', end: 'bottom 45%', scrub: 0.4 } });
     })();
-    $$('.faena__fotos li').forEach(function (li, i) { gsap.fromTo(li, { y: 60 + (i % 3) * 50 }, { y: -40 - (i % 2) * 60, ease: 'none', scrollTrigger: { trigger: '.faena__fotos', start: 'top bottom', end: 'bottom top', scrub: 0.5 } }); gsap.fromTo(li.querySelector('img'), { clipPath: 'inset(100% 0 0 0)' }, { clipPath: 'inset(0% 0 0 0)', duration: 1.2, ease: 'expo.out', delay: i * 0.08, scrollTrigger: { trigger: '.faena__fotos', start: 'top 85%' } }); });
+    $$('.faena__fotos li').forEach(function (li, i) { var movil = window.innerWidth < 900; gsap.fromTo(li, { y: movil ? 24 : 60 + (i % 3) * 50 }, { y: movil ? -24 : -40 - (i % 2) * 60, ease: 'none', scrollTrigger: { trigger: '.faena__fotos', start: 'top bottom', end: 'bottom top', scrub: 0.5 } }); gsap.fromTo(li.querySelector('img'), { clipPath: 'inset(100% 0 0 0)' }, { clipPath: 'inset(0% 0 0 0)', duration: 1.2, ease: 'expo.out', delay: i * 0.08, scrollTrigger: { trigger: '.faena__fotos', start: 'top 85%' } }); });
     gsap.from('.faena__cifras li', { opacity: 0, y: 40, duration: 0.8, stagger: 0.1, scrollTrigger: { trigger: '.faena__cifras', start: 'top 88%' } });
     $$('[data-cuenta]').forEach(function (n) {
       var fin = +n.dataset.cuenta, o = { v: 0 };

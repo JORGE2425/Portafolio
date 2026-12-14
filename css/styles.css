@@ -1076,3 +1076,5 @@ html { font-size: clamp(100%, .42vw + .6rem, 140%); }
 .obra__pantalla .marco, .vitrina .obra:nth-child(n) .obra__pantalla .marco { box-shadow: 0 70px 110px -60px #000, 0 0 0 1px rgba(246,239,228,.14); }
 .oficios strong, .obra__n { color: #8FE3B0; -webkit-text-stroke: 0; }
 .oficios li:nth-child(2) strong { color: #5CD6F0; }
+/* v12 · celular: la quinta foto ya no pisa el rótulo de la tercera */
+@media (max-width: 899px) { .faena__fotos li:nth-child(5) { margin-top: 1rem; } .faena__fotos li:nth-child(3) { margin-top: 1.4rem; } }
